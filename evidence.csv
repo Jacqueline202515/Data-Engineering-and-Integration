@@ -1,0 +1,1201 @@
+evidence_id,institution_id,scope,excerpt,pain_point_label,source_type
+US-0001-E1,US-0001,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0001-E2,US-0001,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0002-E1,US-0002,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0002-E2,US-0002,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+US-0003-E1,US-0003,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0003-E2,US-0003,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0004-E1,US-0004,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0004-E2,US-0004,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0005-E1,US-0005,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0005-E2,US-0005,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0006-E1,US-0006,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0006-E2,US-0006,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0007-E1,US-0007,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0007-E2,US-0007,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0008-E1,US-0008,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0008-E2,US-0008,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0009-E1,US-0009,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0009-E2,US-0009,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+US-0010-E1,US-0010,institution,The partnership team aims to add employers to its recruiting network.,,simulated_college_report
+US-0010-E2,US-0010,institution,Several programs cited a shortage of placement hosts for the upcoming term.,,simulated_college_report
+US-0011-E1,US-0011,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0011-E2,US-0011,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0012-E1,US-0012,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0012-E2,US-0012,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0013-E1,US-0013,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0013-E2,US-0013,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+US-0014-E1,US-0014,institution,Staff identified a need to increase industry participation in career fairs.,,simulated_college_report
+US-0014-E2,US-0014,institution,Advisory members recommended updating coursework to reflect workplace tools.,,simulated_college_report
+US-0015-E1,US-0015,institution,Students requested more help translating project work into examples for interviews.,,simulated_college_report
+US-0015-E2,US-0015,institution,Several programs cited a shortage of placement hosts for the upcoming term.,,simulated_college_report
+US-0016-E1,US-0016,institution,Staff identified a need to increase industry participation in career fairs.,,simulated_college_report
+US-0016-E2,US-0016,institution,The annual plan prioritized adding employers who can supervise work placements.,,simulated_college_report
+US-0017-E1,US-0017,institution,Staff identified a need to increase industry participation in career fairs.,,simulated_college_report
+US-0017-E2,US-0017,institution,The college plans to expand employer participation in recruiting events.,,simulated_college_report
+US-0018-E1,US-0018,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0018-E2,US-0018,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0019-E1,US-0019,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0019-E2,US-0019,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0020-E1,US-0020,institution,Employer feedback highlighted a gap between coursework and job requirements.,,simulated_college_report
+US-0020-E2,US-0020,institution,Staff identified a need to increase industry participation in career fairs.,,simulated_college_report
+US-0021-E1,US-0021,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0021-E2,US-0021,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0022-E1,US-0022,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0022-E2,US-0022,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+US-0023-E1,US-0023,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0023-E2,US-0023,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+US-0024-E1,US-0024,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0024-E2,US-0024,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0025-E1,US-0025,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+US-0025-E2,US-0025,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+US-0026-E1,US-0026,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+US-0026-E2,US-0026,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+US-0027-E1,US-0027,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0027-E2,US-0027,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0028-E1,US-0028,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0028-E2,US-0028,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0029-E1,US-0029,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0029-E2,US-0029,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0030-E1,US-0030,institution,An employer panel asked for stronger applied analytics and communication skills.,,simulated_college_report
+US-0030-E2,US-0030,institution,The career office identified a need for stronger interview preparation.,,simulated_college_report
+US-0031-E1,US-0031,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0031-E2,US-0031,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0032-E1,US-0032,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0032-E2,US-0032,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0033-E1,US-0033,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+US-0033-E2,US-0033,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0034-E1,US-0034,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+US-0034-E2,US-0034,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0035-E1,US-0035,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0035-E2,US-0035,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0036-E1,US-0036,institution,Employer feedback highlighted a gap between coursework and job requirements.,,simulated_college_report
+US-0036-E2,US-0036,institution,Staff identified a need to increase industry participation in career fairs.,,simulated_college_report
+US-0037-E1,US-0037,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+US-0037-E2,US-0037,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0038-E1,US-0038,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0038-E2,US-0038,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0039-E1,US-0039,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+US-0039-E2,US-0039,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0040-E1,US-0040,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0040-E2,US-0040,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0041-E1,US-0041,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0041-E2,US-0041,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0042-E1,US-0042,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+US-0042-E2,US-0042,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+US-0043-E1,US-0043,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0043-E2,US-0043,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0044-E1,US-0044,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+US-0044-E2,US-0044,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0045-E1,US-0045,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+US-0045-E2,US-0045,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0046-E1,US-0046,institution,Staff identified a need to increase industry participation in career fairs.,,simulated_college_report
+US-0046-E2,US-0046,institution,An employer panel asked for stronger applied analytics and communication skills.,,simulated_college_report
+US-0047-E1,US-0047,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0047-E2,US-0047,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0048-E1,US-0048,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+US-0048-E2,US-0048,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0049-E1,US-0049,institution,Students requested more help translating project work into examples for interviews.,,simulated_college_report
+US-0049-E2,US-0049,institution,The career office identified a need for stronger interview preparation.,,simulated_college_report
+US-0050-E1,US-0050,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+US-0050-E2,US-0050,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+US-0051-E1,US-0051,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+US-0051-E2,US-0051,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+US-0052-E1,US-0052,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0052-E2,US-0052,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0053-E1,US-0053,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0053-E2,US-0053,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0054-E1,US-0054,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0054-E2,US-0054,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0055-E1,US-0055,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0055-E2,US-0055,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0056-E1,US-0056,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+US-0056-E2,US-0056,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0057-E1,US-0057,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+US-0057-E2,US-0057,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0058-E1,US-0058,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0058-E2,US-0058,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0059-E1,US-0059,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+US-0059-E2,US-0059,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0060-E1,US-0060,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+US-0060-E2,US-0060,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0061-E1,US-0061,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0061-E2,US-0061,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0062-E1,US-0062,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0062-E2,US-0062,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0063-E1,US-0063,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0063-E2,US-0063,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+US-0064-E1,US-0064,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+US-0064-E2,US-0064,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+US-0065-E1,US-0065,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0065-E2,US-0065,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0066-E1,US-0066,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0066-E2,US-0066,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0067-E1,US-0067,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+US-0067-E2,US-0067,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0068-E1,US-0068,institution,Several programs cited a shortage of placement hosts for the upcoming term.,,simulated_college_report
+US-0068-E2,US-0068,institution,Staff identified a need to increase industry participation in career fairs.,,simulated_college_report
+US-0069-E1,US-0069,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+US-0069-E2,US-0069,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0070-E1,US-0070,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+US-0070-E2,US-0070,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+US-0071-E1,US-0071,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0071-E2,US-0071,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0072-E1,US-0072,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+US-0072-E2,US-0072,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+US-0073-E1,US-0073,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0073-E2,US-0073,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0074-E1,US-0074,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0074-E2,US-0074,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+US-0075-E1,US-0075,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0075-E2,US-0075,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+US-0076-E1,US-0076,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0076-E2,US-0076,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+US-0077-E1,US-0077,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0077-E2,US-0077,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+US-0078-E1,US-0078,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0078-E2,US-0078,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0079-E1,US-0079,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0079-E2,US-0079,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+US-0080-E1,US-0080,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0080-E2,US-0080,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0081-E1,US-0081,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0081-E2,US-0081,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0082-E1,US-0082,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+US-0082-E2,US-0082,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0083-E1,US-0083,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+US-0083-E2,US-0083,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0084-E1,US-0084,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+US-0084-E2,US-0084,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0085-E1,US-0085,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0085-E2,US-0085,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0086-E1,US-0086,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0086-E2,US-0086,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+US-0087-E1,US-0087,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0087-E2,US-0087,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0088-E1,US-0088,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0088-E2,US-0088,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0089-E1,US-0089,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0089-E2,US-0089,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0090-E1,US-0090,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0090-E2,US-0090,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0091-E1,US-0091,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+US-0091-E2,US-0091,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0092-E1,US-0092,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0092-E2,US-0092,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0093-E1,US-0093,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+US-0093-E2,US-0093,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+US-0094-E1,US-0094,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0094-E2,US-0094,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0095-E1,US-0095,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0095-E2,US-0095,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0096-E1,US-0096,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0096-E2,US-0096,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+US-0097-E1,US-0097,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0097-E2,US-0097,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0098-E1,US-0098,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+US-0098-E2,US-0098,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+US-0099-E1,US-0099,institution,The college plans to expand employer participation in recruiting events.,,simulated_college_report
+US-0099-E2,US-0099,institution,Students requested more help translating project work into examples for interviews.,,simulated_college_report
+US-0100-E1,US-0100,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+US-0100-E2,US-0100,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0101-E1,US-0101,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0101-E2,US-0101,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0102-E1,US-0102,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0102-E2,US-0102,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0103-E1,US-0103,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0103-E2,US-0103,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0104-E1,US-0104,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+US-0104-E2,US-0104,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0105-E1,US-0105,institution,Employer feedback highlighted a gap between coursework and job requirements.,,simulated_college_report
+US-0105-E2,US-0105,institution,The career office identified a need for stronger interview preparation.,,simulated_college_report
+US-0106-E1,US-0106,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0106-E2,US-0106,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0107-E1,US-0107,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0107-E2,US-0107,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+US-0108-E1,US-0108,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0108-E2,US-0108,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0109-E1,US-0109,institution,Employer feedback highlighted a gap between coursework and job requirements.,,simulated_college_report
+US-0109-E2,US-0109,institution,Staff identified a need to increase industry participation in career fairs.,,simulated_college_report
+US-0110-E1,US-0110,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0110-E2,US-0110,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0111-E1,US-0111,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+US-0111-E2,US-0111,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0112-E1,US-0112,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+US-0112-E2,US-0112,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0113-E1,US-0113,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0113-E2,US-0113,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0114-E1,US-0114,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0114-E2,US-0114,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+US-0115-E1,US-0115,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0115-E2,US-0115,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0116-E1,US-0116,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0116-E2,US-0116,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0117-E1,US-0117,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0117-E2,US-0117,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+US-0118-E1,US-0118,institution,Staff identified a need to increase industry participation in career fairs.,,simulated_college_report
+US-0118-E2,US-0118,institution,Employer feedback highlighted a gap between coursework and job requirements.,,simulated_college_report
+US-0119-E1,US-0119,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0119-E2,US-0119,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0120-E1,US-0120,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0120-E2,US-0120,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0121-E1,US-0121,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0121-E2,US-0121,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+US-0122-E1,US-0122,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0122-E2,US-0122,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0123-E1,US-0123,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0123-E2,US-0123,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0124-E1,US-0124,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+US-0124-E2,US-0124,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0125-E1,US-0125,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0125-E2,US-0125,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0126-E1,US-0126,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0126-E2,US-0126,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0127-E1,US-0127,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+US-0127-E2,US-0127,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0128-E1,US-0128,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0128-E2,US-0128,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0129-E1,US-0129,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0129-E2,US-0129,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0130-E1,US-0130,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0130-E2,US-0130,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0131-E1,US-0131,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0131-E2,US-0131,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0132-E1,US-0132,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+US-0132-E2,US-0132,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0133-E1,US-0133,institution,Employer feedback highlighted a gap between coursework and job requirements.,,simulated_college_report
+US-0133-E2,US-0133,institution,An employer panel asked for stronger applied analytics and communication skills.,,simulated_college_report
+US-0134-E1,US-0134,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0134-E2,US-0134,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0135-E1,US-0135,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0135-E2,US-0135,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0136-E1,US-0136,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+US-0136-E2,US-0136,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0137-E1,US-0137,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+US-0137-E2,US-0137,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+US-0138-E1,US-0138,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0138-E2,US-0138,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0139-E1,US-0139,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0139-E2,US-0139,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0140-E1,US-0140,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+US-0140-E2,US-0140,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0141-E1,US-0141,institution,The career office identified a need for stronger interview preparation.,,simulated_college_report
+US-0141-E2,US-0141,institution,Students requested more help translating project work into examples for interviews.,,simulated_college_report
+US-0142-E1,US-0142,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+US-0142-E2,US-0142,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0143-E1,US-0143,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0143-E2,US-0143,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0144-E1,US-0144,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+US-0144-E2,US-0144,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+US-0145-E1,US-0145,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0145-E2,US-0145,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+US-0146-E1,US-0146,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+US-0146-E2,US-0146,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+US-0147-E1,US-0147,institution,Staff identified a need to increase industry participation in career fairs.,,simulated_college_report
+US-0147-E2,US-0147,institution,Placement coordinators reported difficulty securing enough supervised placements.,,simulated_college_report
+US-0148-E1,US-0148,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0148-E2,US-0148,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+US-0149-E1,US-0149,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0149-E2,US-0149,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0150-E1,US-0150,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0150-E2,US-0150,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+US-0151-E1,US-0151,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0151-E2,US-0151,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0152-E1,US-0152,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0152-E2,US-0152,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+US-0153-E1,US-0153,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0153-E2,US-0153,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0154-E1,US-0154,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0154-E2,US-0154,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+US-0155-E1,US-0155,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+US-0155-E2,US-0155,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+US-0156-E1,US-0156,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+US-0156-E2,US-0156,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+US-0157-E1,US-0157,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+US-0157-E2,US-0157,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0158-E1,US-0158,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0158-E2,US-0158,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0159-E1,US-0159,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+US-0159-E2,US-0159,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+US-0160-E1,US-0160,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0160-E2,US-0160,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0161-E1,US-0161,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0161-E2,US-0161,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0162-E1,US-0162,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+US-0162-E2,US-0162,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0163-E1,US-0163,institution,The annual plan prioritized adding employers who can supervise work placements.,,simulated_college_report
+US-0163-E2,US-0163,institution,Employer feedback highlighted a gap between coursework and job requirements.,,simulated_college_report
+US-0164-E1,US-0164,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0164-E2,US-0164,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0165-E1,US-0165,institution,Students requested more help translating project work into examples for interviews.,,simulated_college_report
+US-0165-E2,US-0165,institution,Advising staff reported demand for interview practice and portfolio feedback.,,simulated_college_report
+US-0166-E1,US-0166,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+US-0166-E2,US-0166,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+US-0167-E1,US-0167,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0167-E2,US-0167,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0168-E1,US-0168,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0168-E2,US-0168,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0169-E1,US-0169,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0169-E2,US-0169,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0170-E1,US-0170,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0170-E2,US-0170,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0171-E1,US-0171,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0171-E2,US-0171,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0172-E1,US-0172,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0172-E2,US-0172,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0173-E1,US-0173,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0173-E2,US-0173,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+US-0174-E1,US-0174,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0174-E2,US-0174,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0175-E1,US-0175,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+US-0175-E2,US-0175,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0176-E1,US-0176,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+US-0176-E2,US-0176,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+US-0177-E1,US-0177,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+US-0177-E2,US-0177,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0178-E1,US-0178,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0178-E2,US-0178,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0179-E1,US-0179,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0179-E2,US-0179,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+US-0180-E1,US-0180,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0180-E2,US-0180,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0181-E1,US-0181,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+US-0181-E2,US-0181,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0182-E1,US-0182,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0182-E2,US-0182,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0183-E1,US-0183,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0183-E2,US-0183,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0184-E1,US-0184,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0184-E2,US-0184,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0185-E1,US-0185,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0185-E2,US-0185,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0186-E1,US-0186,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+US-0186-E2,US-0186,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0187-E1,US-0187,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+US-0187-E2,US-0187,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+US-0188-E1,US-0188,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0188-E2,US-0188,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+US-0189-E1,US-0189,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+US-0189-E2,US-0189,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0190-E1,US-0190,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0190-E2,US-0190,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0191-E1,US-0191,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0191-E2,US-0191,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+US-0192-E1,US-0192,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+US-0192-E2,US-0192,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0193-E1,US-0193,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0193-E2,US-0193,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0194-E1,US-0194,institution,Students requested more help translating project work into examples for interviews.,,simulated_college_report
+US-0194-E2,US-0194,institution,Advising staff reported demand for interview practice and portfolio feedback.,,simulated_college_report
+US-0195-E1,US-0195,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0195-E2,US-0195,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0196-E1,US-0196,institution,Staff identified a need to increase industry participation in career fairs.,,simulated_college_report
+US-0196-E2,US-0196,institution,The annual plan prioritized adding employers who can supervise work placements.,,simulated_college_report
+US-0197-E1,US-0197,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0197-E2,US-0197,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0198-E1,US-0198,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0198-E2,US-0198,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0199-E1,US-0199,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0199-E2,US-0199,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0200-E1,US-0200,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+US-0200-E2,US-0200,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0201-E1,US-0201,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+US-0201-E2,US-0201,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0202-E1,US-0202,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0202-E2,US-0202,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0203-E1,US-0203,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+US-0203-E2,US-0203,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0204-E1,US-0204,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0204-E2,US-0204,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+US-0205-E1,US-0205,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+US-0205-E2,US-0205,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+US-0206-E1,US-0206,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0206-E2,US-0206,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0207-E1,US-0207,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0207-E2,US-0207,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0208-E1,US-0208,institution,The partnership team aims to add employers to its recruiting network.,,simulated_college_report
+US-0208-E2,US-0208,institution,Staff identified a need to increase industry participation in career fairs.,,simulated_college_report
+US-0209-E1,US-0209,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0209-E2,US-0209,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0210-E1,US-0210,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0210-E2,US-0210,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+US-0211-E1,US-0211,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0211-E2,US-0211,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0212-E1,US-0212,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+US-0212-E2,US-0212,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+US-0213-E1,US-0213,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0213-E2,US-0213,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0214-E1,US-0214,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+US-0214-E2,US-0214,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+US-0215-E1,US-0215,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+US-0215-E2,US-0215,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0216-E1,US-0216,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0216-E2,US-0216,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0217-E1,US-0217,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0217-E2,US-0217,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0218-E1,US-0218,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0218-E2,US-0218,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0219-E1,US-0219,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0219-E2,US-0219,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+US-0220-E1,US-0220,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0220-E2,US-0220,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0221-E1,US-0221,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0221-E2,US-0221,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+US-0222-E1,US-0222,institution,The career office identified a need for stronger interview preparation.,,simulated_college_report
+US-0222-E2,US-0222,institution,Placement coordinators reported difficulty securing enough supervised placements.,,simulated_college_report
+US-0223-E1,US-0223,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0223-E2,US-0223,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0224-E1,US-0224,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0224-E2,US-0224,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0225-E1,US-0225,institution,The partnership team aims to add employers to its recruiting network.,,simulated_college_report
+US-0225-E2,US-0225,institution,The college plans to expand employer participation in recruiting events.,,simulated_college_report
+US-0226-E1,US-0226,institution,Advising staff reported demand for interview practice and portfolio feedback.,,simulated_college_report
+US-0226-E2,US-0226,institution,Employer feedback highlighted a gap between coursework and job requirements.,,simulated_college_report
+US-0227-E1,US-0227,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0227-E2,US-0227,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0228-E1,US-0228,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0228-E2,US-0228,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0229-E1,US-0229,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+US-0229-E2,US-0229,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0230-E1,US-0230,institution,Employer feedback highlighted a gap between coursework and job requirements.,,simulated_college_report
+US-0230-E2,US-0230,institution,Advisory members recommended updating coursework to reflect workplace tools.,,simulated_college_report
+US-0231-E1,US-0231,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0231-E2,US-0231,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+US-0232-E1,US-0232,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+US-0232-E2,US-0232,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+US-0233-E1,US-0233,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0233-E2,US-0233,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+US-0234-E1,US-0234,institution,Staff identified a need to increase industry participation in career fairs.,,simulated_college_report
+US-0234-E2,US-0234,institution,Several programs cited a shortage of placement hosts for the upcoming term.,,simulated_college_report
+US-0235-E1,US-0235,institution,Several programs cited a shortage of placement hosts for the upcoming term.,,simulated_college_report
+US-0235-E2,US-0235,institution,The career office identified a need for stronger interview preparation.,,simulated_college_report
+US-0236-E1,US-0236,institution,Several programs cited a shortage of placement hosts for the upcoming term.,,simulated_college_report
+US-0236-E2,US-0236,institution,Employer feedback highlighted a gap between coursework and job requirements.,,simulated_college_report
+US-0237-E1,US-0237,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0237-E2,US-0237,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0238-E1,US-0238,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0238-E2,US-0238,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0239-E1,US-0239,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0239-E2,US-0239,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0240-E1,US-0240,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0240-E2,US-0240,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0241-E1,US-0241,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0241-E2,US-0241,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0242-E1,US-0242,institution,The college plans to expand employer participation in recruiting events.,,simulated_college_report
+US-0242-E2,US-0242,institution,Advising staff reported demand for interview practice and portfolio feedback.,,simulated_college_report
+US-0243-E1,US-0243,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0243-E2,US-0243,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0244-E1,US-0244,institution,The partnership team aims to add employers to its recruiting network.,,simulated_college_report
+US-0244-E2,US-0244,institution,The career office identified a need for stronger interview preparation.,,simulated_college_report
+US-0245-E1,US-0245,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0245-E2,US-0245,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0246-E1,US-0246,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0246-E2,US-0246,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+US-0247-E1,US-0247,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0247-E2,US-0247,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0248-E1,US-0248,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+US-0248-E2,US-0248,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0249-E1,US-0249,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+US-0249-E2,US-0249,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0250-E1,US-0250,institution,Advising staff reported demand for interview practice and portfolio feedback.,,simulated_college_report
+US-0250-E2,US-0250,institution,Advisory members recommended updating coursework to reflect workplace tools.,,simulated_college_report
+US-0251-E1,US-0251,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0251-E2,US-0251,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+US-0252-E1,US-0252,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0252-E2,US-0252,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0253-E1,US-0253,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+US-0253-E2,US-0253,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+US-0254-E1,US-0254,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0254-E2,US-0254,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0255-E1,US-0255,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0255-E2,US-0255,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0256-E1,US-0256,institution,The partnership team aims to add employers to its recruiting network.,,simulated_college_report
+US-0256-E2,US-0256,institution,Students requested more help translating project work into examples for interviews.,,simulated_college_report
+US-0257-E1,US-0257,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+US-0257-E2,US-0257,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0258-E1,US-0258,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0258-E2,US-0258,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0259-E1,US-0259,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+US-0259-E2,US-0259,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0260-E1,US-0260,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0260-E2,US-0260,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0261-E1,US-0261,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0261-E2,US-0261,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0262-E1,US-0262,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0262-E2,US-0262,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0263-E1,US-0263,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0263-E2,US-0263,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0264-E1,US-0264,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0264-E2,US-0264,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0265-E1,US-0265,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0265-E2,US-0265,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+US-0266-E1,US-0266,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0266-E2,US-0266,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0267-E1,US-0267,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+US-0267-E2,US-0267,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0268-E1,US-0268,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0268-E2,US-0268,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0269-E1,US-0269,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0269-E2,US-0269,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+US-0270-E1,US-0270,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0270-E2,US-0270,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0271-E1,US-0271,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+US-0271-E2,US-0271,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0272-E1,US-0272,institution,Advisory members recommended updating coursework to reflect workplace tools.,,simulated_college_report
+US-0272-E2,US-0272,institution,The college plans to expand employer participation in recruiting events.,,simulated_college_report
+US-0273-E1,US-0273,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+US-0273-E2,US-0273,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0274-E1,US-0274,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0274-E2,US-0274,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0275-E1,US-0275,institution,Staff identified a need to increase industry participation in career fairs.,,simulated_college_report
+US-0275-E2,US-0275,institution,The partnership team aims to add employers to its recruiting network.,,simulated_college_report
+US-0276-E1,US-0276,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+US-0276-E2,US-0276,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0277-E1,US-0277,institution,Employer feedback highlighted a gap between coursework and job requirements.,,simulated_college_report
+US-0277-E2,US-0277,institution,Students requested more help translating project work into examples for interviews.,,simulated_college_report
+US-0278-E1,US-0278,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0278-E2,US-0278,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0279-E1,US-0279,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0279-E2,US-0279,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0280-E1,US-0280,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0280-E2,US-0280,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0281-E1,US-0281,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0281-E2,US-0281,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0282-E1,US-0282,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0282-E2,US-0282,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+US-0283-E1,US-0283,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0283-E2,US-0283,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+US-0284-E1,US-0284,institution,The college plans to expand employer participation in recruiting events.,,simulated_college_report
+US-0284-E2,US-0284,institution,Advising staff reported demand for interview practice and portfolio feedback.,,simulated_college_report
+US-0285-E1,US-0285,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0285-E2,US-0285,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0286-E1,US-0286,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0286-E2,US-0286,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0287-E1,US-0287,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+US-0287-E2,US-0287,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0288-E1,US-0288,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0288-E2,US-0288,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+US-0289-E1,US-0289,institution,Advising staff reported demand for interview practice and portfolio feedback.,,simulated_college_report
+US-0289-E2,US-0289,institution,An employer panel asked for stronger applied analytics and communication skills.,,simulated_college_report
+US-0290-E1,US-0290,institution,Staff identified a need to increase industry participation in career fairs.,,simulated_college_report
+US-0290-E2,US-0290,institution,The partnership team aims to add employers to its recruiting network.,,simulated_college_report
+US-0291-E1,US-0291,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+US-0291-E2,US-0291,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0292-E1,US-0292,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0292-E2,US-0292,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0293-E1,US-0293,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+US-0293-E2,US-0293,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0294-E1,US-0294,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+US-0294-E2,US-0294,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+US-0295-E1,US-0295,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+US-0295-E2,US-0295,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+US-0296-E1,US-0296,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0296-E2,US-0296,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0297-E1,US-0297,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+US-0297-E2,US-0297,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+US-0298-E1,US-0298,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+US-0298-E2,US-0298,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+US-0299-E1,US-0299,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+US-0299-E2,US-0299,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+US-0300-E1,US-0300,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+US-0300-E2,US-0300,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0001-E1,CA-0001,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0001-E2,CA-0001,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0002-E1,CA-0002,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0002-E2,CA-0002,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0003-E1,CA-0003,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+CA-0003-E2,CA-0003,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0004-E1,CA-0004,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0004-E2,CA-0004,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0005-E1,CA-0005,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0005-E2,CA-0005,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0006-E1,CA-0006,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0006-E2,CA-0006,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+CA-0007-E1,CA-0007,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0007-E2,CA-0007,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0008-E1,CA-0008,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0008-E2,CA-0008,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0009-E1,CA-0009,institution,Advisory members recommended updating coursework to reflect workplace tools.,,simulated_college_report
+CA-0009-E2,CA-0009,institution,Staff identified a need to increase industry participation in career fairs.,,simulated_college_report
+CA-0010-E1,CA-0010,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+CA-0010-E2,CA-0010,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0011-E1,CA-0011,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+CA-0011-E2,CA-0011,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+CA-0012-E1,CA-0012,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0012-E2,CA-0012,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0013-E1,CA-0013,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0013-E2,CA-0013,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+CA-0014-E1,CA-0014,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+CA-0014-E2,CA-0014,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0015-E1,CA-0015,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0015-E2,CA-0015,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0016-E1,CA-0016,institution,Students requested more help translating project work into examples for interviews.,,simulated_college_report
+CA-0016-E2,CA-0016,institution,Advising staff reported demand for interview practice and portfolio feedback.,,simulated_college_report
+CA-0017-E1,CA-0017,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0017-E2,CA-0017,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0018-E1,CA-0018,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+CA-0018-E2,CA-0018,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0019-E1,CA-0019,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0019-E2,CA-0019,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+CA-0020-E1,CA-0020,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0020-E2,CA-0020,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0021-E1,CA-0021,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0021-E2,CA-0021,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0022-E1,CA-0022,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+CA-0022-E2,CA-0022,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+CA-0023-E1,CA-0023,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0023-E2,CA-0023,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0024-E1,CA-0024,institution,The college plans to expand employer participation in recruiting events.,,simulated_college_report
+CA-0024-E2,CA-0024,institution,Staff identified a need to increase industry participation in career fairs.,,simulated_college_report
+CA-0025-E1,CA-0025,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0025-E2,CA-0025,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0026-E1,CA-0026,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0026-E2,CA-0026,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+CA-0027-E1,CA-0027,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0027-E2,CA-0027,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0028-E1,CA-0028,institution,The career office identified a need for stronger interview preparation.,,simulated_college_report
+CA-0028-E2,CA-0028,institution,The career office identified a need for stronger interview preparation.,,simulated_college_report
+CA-0029-E1,CA-0029,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+CA-0029-E2,CA-0029,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0030-E1,CA-0030,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0030-E2,CA-0030,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+CA-0031-E1,CA-0031,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+CA-0031-E2,CA-0031,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0032-E1,CA-0032,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0032-E2,CA-0032,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0033-E1,CA-0033,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0033-E2,CA-0033,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0034-E1,CA-0034,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0034-E2,CA-0034,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0035-E1,CA-0035,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0035-E2,CA-0035,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0036-E1,CA-0036,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0036-E2,CA-0036,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+CA-0037-E1,CA-0037,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0037-E2,CA-0037,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+CA-0038-E1,CA-0038,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0038-E2,CA-0038,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0039-E1,CA-0039,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0039-E2,CA-0039,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+CA-0040-E1,CA-0040,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0040-E2,CA-0040,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0041-E1,CA-0041,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0041-E2,CA-0041,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0042-E1,CA-0042,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0042-E2,CA-0042,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0043-E1,CA-0043,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0043-E2,CA-0043,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0044-E1,CA-0044,institution,Employer feedback highlighted a gap between coursework and job requirements.,,simulated_college_report
+CA-0044-E2,CA-0044,institution,An employer panel asked for stronger applied analytics and communication skills.,,simulated_college_report
+CA-0045-E1,CA-0045,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0045-E2,CA-0045,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0046-E1,CA-0046,institution,Students requested more help translating project work into examples for interviews.,,simulated_college_report
+CA-0046-E2,CA-0046,institution,Advising staff reported demand for interview practice and portfolio feedback.,,simulated_college_report
+CA-0047-E1,CA-0047,institution,Advising staff reported demand for interview practice and portfolio feedback.,,simulated_college_report
+CA-0047-E2,CA-0047,institution,Advisory members recommended updating coursework to reflect workplace tools.,,simulated_college_report
+CA-0048-E1,CA-0048,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0048-E2,CA-0048,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0049-E1,CA-0049,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0049-E2,CA-0049,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0050-E1,CA-0050,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0050-E2,CA-0050,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0051-E1,CA-0051,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0051-E2,CA-0051,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0052-E1,CA-0052,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0052-E2,CA-0052,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+CA-0053-E1,CA-0053,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0053-E2,CA-0053,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0054-E1,CA-0054,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0054-E2,CA-0054,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+CA-0055-E1,CA-0055,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0055-E2,CA-0055,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0056-E1,CA-0056,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0056-E2,CA-0056,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0057-E1,CA-0057,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0057-E2,CA-0057,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0058-E1,CA-0058,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0058-E2,CA-0058,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0059-E1,CA-0059,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0059-E2,CA-0059,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0060-E1,CA-0060,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0060-E2,CA-0060,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+CA-0061-E1,CA-0061,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0061-E2,CA-0061,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0062-E1,CA-0062,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0062-E2,CA-0062,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0063-E1,CA-0063,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+CA-0063-E2,CA-0063,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0064-E1,CA-0064,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+CA-0064-E2,CA-0064,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+CA-0065-E1,CA-0065,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+CA-0065-E2,CA-0065,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0066-E1,CA-0066,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0066-E2,CA-0066,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0067-E1,CA-0067,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0067-E2,CA-0067,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0068-E1,CA-0068,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+CA-0068-E2,CA-0068,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0069-E1,CA-0069,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+CA-0069-E2,CA-0069,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0070-E1,CA-0070,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0070-E2,CA-0070,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0071-E1,CA-0071,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+CA-0071-E2,CA-0071,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0072-E1,CA-0072,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0072-E2,CA-0072,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+CA-0073-E1,CA-0073,institution,Several programs cited a shortage of placement hosts for the upcoming term.,,simulated_college_report
+CA-0073-E2,CA-0073,institution,Several programs cited a shortage of placement hosts for the upcoming term.,,simulated_college_report
+CA-0074-E1,CA-0074,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0074-E2,CA-0074,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+CA-0075-E1,CA-0075,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+CA-0075-E2,CA-0075,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0076-E1,CA-0076,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+CA-0076-E2,CA-0076,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0077-E1,CA-0077,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0077-E2,CA-0077,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0078-E1,CA-0078,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0078-E2,CA-0078,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0079-E1,CA-0079,institution,The college plans to expand employer participation in recruiting events.,,simulated_college_report
+CA-0079-E2,CA-0079,institution,An employer panel asked for stronger applied analytics and communication skills.,,simulated_college_report
+CA-0080-E1,CA-0080,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0080-E2,CA-0080,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0081-E1,CA-0081,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0081-E2,CA-0081,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+CA-0082-E1,CA-0082,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0082-E2,CA-0082,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0083-E1,CA-0083,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0083-E2,CA-0083,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0084-E1,CA-0084,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0084-E2,CA-0084,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0085-E1,CA-0085,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0085-E2,CA-0085,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0086-E1,CA-0086,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0086-E2,CA-0086,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0087-E1,CA-0087,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0087-E2,CA-0087,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0088-E1,CA-0088,institution,The partnership team aims to add employers to its recruiting network.,,simulated_college_report
+CA-0088-E2,CA-0088,institution,Students requested more help translating project work into examples for interviews.,,simulated_college_report
+CA-0089-E1,CA-0089,institution,An employer panel asked for stronger applied analytics and communication skills.,,simulated_college_report
+CA-0089-E2,CA-0089,institution,Advisory members recommended updating coursework to reflect workplace tools.,,simulated_college_report
+CA-0090-E1,CA-0090,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0090-E2,CA-0090,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+CA-0091-E1,CA-0091,institution,The annual plan prioritized adding employers who can supervise work placements.,,simulated_college_report
+CA-0091-E2,CA-0091,institution,The college plans to expand employer participation in recruiting events.,,simulated_college_report
+CA-0092-E1,CA-0092,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0092-E2,CA-0092,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0093-E1,CA-0093,institution,The partnership team aims to add employers to its recruiting network.,,simulated_college_report
+CA-0093-E2,CA-0093,institution,The college plans to expand employer participation in recruiting events.,,simulated_college_report
+CA-0094-E1,CA-0094,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0094-E2,CA-0094,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0095-E1,CA-0095,institution,Advisory members recommended updating coursework to reflect workplace tools.,,simulated_college_report
+CA-0095-E2,CA-0095,institution,Several programs cited a shortage of placement hosts for the upcoming term.,,simulated_college_report
+CA-0096-E1,CA-0096,institution,Several programs cited a shortage of placement hosts for the upcoming term.,,simulated_college_report
+CA-0096-E2,CA-0096,institution,The partnership team aims to add employers to its recruiting network.,,simulated_college_report
+CA-0097-E1,CA-0097,institution,Staff identified a need to increase industry participation in career fairs.,,simulated_college_report
+CA-0097-E2,CA-0097,institution,The partnership team aims to add employers to its recruiting network.,,simulated_college_report
+CA-0098-E1,CA-0098,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+CA-0098-E2,CA-0098,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0099-E1,CA-0099,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0099-E2,CA-0099,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0100-E1,CA-0100,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0100-E2,CA-0100,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+CA-0101-E1,CA-0101,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0101-E2,CA-0101,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0102-E1,CA-0102,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+CA-0102-E2,CA-0102,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0103-E1,CA-0103,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0103-E2,CA-0103,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0104-E1,CA-0104,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+CA-0104-E2,CA-0104,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+CA-0105-E1,CA-0105,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0105-E2,CA-0105,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0106-E1,CA-0106,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0106-E2,CA-0106,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0107-E1,CA-0107,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0107-E2,CA-0107,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0108-E1,CA-0108,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0108-E2,CA-0108,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0109-E1,CA-0109,institution,An employer panel asked for stronger applied analytics and communication skills.,,simulated_college_report
+CA-0109-E2,CA-0109,institution,Employer feedback highlighted a gap between coursework and job requirements.,,simulated_college_report
+CA-0110-E1,CA-0110,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0110-E2,CA-0110,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0111-E1,CA-0111,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0111-E2,CA-0111,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0112-E1,CA-0112,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+CA-0112-E2,CA-0112,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0113-E1,CA-0113,institution,The college plans to expand employer participation in recruiting events.,,simulated_college_report
+CA-0113-E2,CA-0113,institution,The partnership team aims to add employers to its recruiting network.,,simulated_college_report
+CA-0114-E1,CA-0114,institution,Advising staff reported demand for interview practice and portfolio feedback.,,simulated_college_report
+CA-0114-E2,CA-0114,institution,Staff identified a need to increase industry participation in career fairs.,,simulated_college_report
+CA-0115-E1,CA-0115,institution,Advising staff reported demand for interview practice and portfolio feedback.,,simulated_college_report
+CA-0115-E2,CA-0115,institution,Advisory members recommended updating coursework to reflect workplace tools.,,simulated_college_report
+CA-0116-E1,CA-0116,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0116-E2,CA-0116,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0117-E1,CA-0117,institution,Advisory members recommended updating coursework to reflect workplace tools.,,simulated_college_report
+CA-0117-E2,CA-0117,institution,An employer panel asked for stronger applied analytics and communication skills.,,simulated_college_report
+CA-0118-E1,CA-0118,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0118-E2,CA-0118,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0119-E1,CA-0119,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0119-E2,CA-0119,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0120-E1,CA-0120,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0120-E2,CA-0120,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0121-E1,CA-0121,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0121-E2,CA-0121,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0122-E1,CA-0122,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0122-E2,CA-0122,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0123-E1,CA-0123,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0123-E2,CA-0123,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+CA-0124-E1,CA-0124,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+CA-0124-E2,CA-0124,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0125-E1,CA-0125,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0125-E2,CA-0125,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0126-E1,CA-0126,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0126-E2,CA-0126,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0127-E1,CA-0127,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0127-E2,CA-0127,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0128-E1,CA-0128,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0128-E2,CA-0128,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0129-E1,CA-0129,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0129-E2,CA-0129,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0130-E1,CA-0130,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+CA-0130-E2,CA-0130,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0131-E1,CA-0131,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0131-E2,CA-0131,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0132-E1,CA-0132,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0132-E2,CA-0132,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0133-E1,CA-0133,institution,The college plans to expand employer participation in recruiting events.,,simulated_college_report
+CA-0133-E2,CA-0133,institution,Several programs cited a shortage of placement hosts for the upcoming term.,,simulated_college_report
+CA-0134-E1,CA-0134,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+CA-0134-E2,CA-0134,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0135-E1,CA-0135,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0135-E2,CA-0135,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0136-E1,CA-0136,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0136-E2,CA-0136,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0137-E1,CA-0137,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0137-E2,CA-0137,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0138-E1,CA-0138,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0138-E2,CA-0138,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+CA-0139-E1,CA-0139,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0139-E2,CA-0139,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0140-E1,CA-0140,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0140-E2,CA-0140,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0141-E1,CA-0141,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0141-E2,CA-0141,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0142-E1,CA-0142,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0142-E2,CA-0142,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0143-E1,CA-0143,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0143-E2,CA-0143,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+CA-0144-E1,CA-0144,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0144-E2,CA-0144,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0145-E1,CA-0145,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+CA-0145-E2,CA-0145,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0146-E1,CA-0146,institution,Students requested more help translating project work into examples for interviews.,,simulated_college_report
+CA-0146-E2,CA-0146,institution,The college plans to expand employer participation in recruiting events.,,simulated_college_report
+CA-0147-E1,CA-0147,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0147-E2,CA-0147,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0148-E1,CA-0148,institution,Placement coordinators reported difficulty securing enough supervised placements.,,simulated_college_report
+CA-0148-E2,CA-0148,institution,The career office identified a need for stronger interview preparation.,,simulated_college_report
+CA-0149-E1,CA-0149,institution,Advising staff reported demand for interview practice and portfolio feedback.,,simulated_college_report
+CA-0149-E2,CA-0149,institution,Advising staff reported demand for interview practice and portfolio feedback.,,simulated_college_report
+CA-0150-E1,CA-0150,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0150-E2,CA-0150,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+CA-0151-E1,CA-0151,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0151-E2,CA-0151,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0152-E1,CA-0152,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0152-E2,CA-0152,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0153-E1,CA-0153,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0153-E2,CA-0153,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+CA-0154-E1,CA-0154,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0154-E2,CA-0154,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+CA-0155-E1,CA-0155,institution,The partnership team aims to add employers to its recruiting network.,,simulated_college_report
+CA-0155-E2,CA-0155,institution,The college plans to expand employer participation in recruiting events.,,simulated_college_report
+CA-0156-E1,CA-0156,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0156-E2,CA-0156,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+CA-0157-E1,CA-0157,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0157-E2,CA-0157,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0158-E1,CA-0158,institution,Employer feedback highlighted a gap between coursework and job requirements.,,simulated_college_report
+CA-0158-E2,CA-0158,institution,The annual plan prioritized adding employers who can supervise work placements.,,simulated_college_report
+CA-0159-E1,CA-0159,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0159-E2,CA-0159,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0160-E1,CA-0160,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+CA-0160-E2,CA-0160,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0161-E1,CA-0161,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0161-E2,CA-0161,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0162-E1,CA-0162,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0162-E2,CA-0162,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0163-E1,CA-0163,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0163-E2,CA-0163,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0164-E1,CA-0164,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0164-E2,CA-0164,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+CA-0165-E1,CA-0165,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0165-E2,CA-0165,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0166-E1,CA-0166,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0166-E2,CA-0166,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0167-E1,CA-0167,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0167-E2,CA-0167,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+CA-0168-E1,CA-0168,institution,The career office identified a need for stronger interview preparation.,,simulated_college_report
+CA-0168-E2,CA-0168,institution,Students requested more help translating project work into examples for interviews.,,simulated_college_report
+CA-0169-E1,CA-0169,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0169-E2,CA-0169,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0170-E1,CA-0170,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+CA-0170-E2,CA-0170,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0171-E1,CA-0171,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0171-E2,CA-0171,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0172-E1,CA-0172,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0172-E2,CA-0172,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0173-E1,CA-0173,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0173-E2,CA-0173,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0174-E1,CA-0174,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0174-E2,CA-0174,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0175-E1,CA-0175,institution,Students requested more help translating project work into examples for interviews.,,simulated_college_report
+CA-0175-E2,CA-0175,institution,Employer feedback highlighted a gap between coursework and job requirements.,,simulated_college_report
+CA-0176-E1,CA-0176,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+CA-0176-E2,CA-0176,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0177-E1,CA-0177,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+CA-0177-E2,CA-0177,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0178-E1,CA-0178,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0178-E2,CA-0178,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0179-E1,CA-0179,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+CA-0179-E2,CA-0179,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+CA-0180-E1,CA-0180,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0180-E2,CA-0180,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0181-E1,CA-0181,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0181-E2,CA-0181,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0182-E1,CA-0182,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0182-E2,CA-0182,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0183-E1,CA-0183,institution,Placement coordinators reported difficulty securing enough supervised placements.,,simulated_college_report
+CA-0183-E2,CA-0183,institution,The partnership team aims to add employers to its recruiting network.,,simulated_college_report
+CA-0184-E1,CA-0184,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0184-E2,CA-0184,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0185-E1,CA-0185,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0185-E2,CA-0185,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0186-E1,CA-0186,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0186-E2,CA-0186,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+CA-0187-E1,CA-0187,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0187-E2,CA-0187,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+CA-0188-E1,CA-0188,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+CA-0188-E2,CA-0188,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0189-E1,CA-0189,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0189-E2,CA-0189,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+CA-0190-E1,CA-0190,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+CA-0190-E2,CA-0190,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0191-E1,CA-0191,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0191-E2,CA-0191,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0192-E1,CA-0192,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0192-E2,CA-0192,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0193-E1,CA-0193,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+CA-0193-E2,CA-0193,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+CA-0194-E1,CA-0194,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0194-E2,CA-0194,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0195-E1,CA-0195,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0195-E2,CA-0195,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0196-E1,CA-0196,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0196-E2,CA-0196,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0197-E1,CA-0197,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0197-E2,CA-0197,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0198-E1,CA-0198,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0198-E2,CA-0198,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0199-E1,CA-0199,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+CA-0199-E2,CA-0199,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+CA-0200-E1,CA-0200,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0200-E2,CA-0200,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+CA-0201-E1,CA-0201,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0201-E2,CA-0201,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+CA-0202-E1,CA-0202,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0202-E2,CA-0202,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0203-E1,CA-0203,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0203-E2,CA-0203,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0204-E1,CA-0204,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0204-E2,CA-0204,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0205-E1,CA-0205,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0205-E2,CA-0205,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0206-E1,CA-0206,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0206-E2,CA-0206,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0207-E1,CA-0207,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0207-E2,CA-0207,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0208-E1,CA-0208,institution,Advising staff reported demand for interview practice and portfolio feedback.,,simulated_college_report
+CA-0208-E2,CA-0208,institution,The annual plan prioritized adding employers who can supervise work placements.,,simulated_college_report
+CA-0209-E1,CA-0209,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0209-E2,CA-0209,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0210-E1,CA-0210,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+CA-0210-E2,CA-0210,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+CA-0211-E1,CA-0211,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0211-E2,CA-0211,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0212-E1,CA-0212,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0212-E2,CA-0212,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0213-E1,CA-0213,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+CA-0213-E2,CA-0213,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+CA-0214-E1,CA-0214,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+CA-0214-E2,CA-0214,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0215-E1,CA-0215,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0215-E2,CA-0215,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0216-E1,CA-0216,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0216-E2,CA-0216,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0217-E1,CA-0217,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0217-E2,CA-0217,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0218-E1,CA-0218,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0218-E2,CA-0218,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0219-E1,CA-0219,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0219-E2,CA-0219,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0220-E1,CA-0220,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0220-E2,CA-0220,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0221-E1,CA-0221,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+CA-0221-E2,CA-0221,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+CA-0222-E1,CA-0222,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0222-E2,CA-0222,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0223-E1,CA-0223,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0223-E2,CA-0223,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+CA-0224-E1,CA-0224,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0224-E2,CA-0224,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+CA-0225-E1,CA-0225,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0225-E2,CA-0225,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0226-E1,CA-0226,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+CA-0226-E2,CA-0226,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0227-E1,CA-0227,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0227-E2,CA-0227,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0228-E1,CA-0228,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0228-E2,CA-0228,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0229-E1,CA-0229,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0229-E2,CA-0229,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0230-E1,CA-0230,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0230-E2,CA-0230,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0231-E1,CA-0231,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0231-E2,CA-0231,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0232-E1,CA-0232,institution,Employer feedback highlighted a gap between coursework and job requirements.,,simulated_college_report
+CA-0232-E2,CA-0232,institution,The college plans to expand employer participation in recruiting events.,,simulated_college_report
+CA-0233-E1,CA-0233,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+CA-0233-E2,CA-0233,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0234-E1,CA-0234,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0234-E2,CA-0234,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0235-E1,CA-0235,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0235-E2,CA-0235,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0236-E1,CA-0236,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0236-E2,CA-0236,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+CA-0237-E1,CA-0237,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0237-E2,CA-0237,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0238-E1,CA-0238,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+CA-0238-E2,CA-0238,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+CA-0239-E1,CA-0239,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0239-E2,CA-0239,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+CA-0240-E1,CA-0240,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0240-E2,CA-0240,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+CA-0241-E1,CA-0241,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0241-E2,CA-0241,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0242-E1,CA-0242,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0242-E2,CA-0242,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0243-E1,CA-0243,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+CA-0243-E2,CA-0243,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0244-E1,CA-0244,institution,The career office identified a need for stronger interview preparation.,,simulated_college_report
+CA-0244-E2,CA-0244,institution,The partnership team aims to add employers to its recruiting network.,,simulated_college_report
+CA-0245-E1,CA-0245,institution,An employer panel asked for stronger applied analytics and communication skills.,,simulated_college_report
+CA-0245-E2,CA-0245,institution,Students requested more help translating project work into examples for interviews.,,simulated_college_report
+CA-0246-E1,CA-0246,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0246-E2,CA-0246,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0247-E1,CA-0247,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0247-E2,CA-0247,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0248-E1,CA-0248,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0248-E2,CA-0248,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0249-E1,CA-0249,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0249-E2,CA-0249,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0250-E1,CA-0250,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0250-E2,CA-0250,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0251-E1,CA-0251,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0251-E2,CA-0251,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+CA-0252-E1,CA-0252,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0252-E2,CA-0252,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+CA-0253-E1,CA-0253,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0253-E2,CA-0253,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0254-E1,CA-0254,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0254-E2,CA-0254,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+CA-0255-E1,CA-0255,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0255-E2,CA-0255,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0256-E1,CA-0256,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0256-E2,CA-0256,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0257-E1,CA-0257,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0257-E2,CA-0257,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0258-E1,CA-0258,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0258-E2,CA-0258,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0259-E1,CA-0259,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0259-E2,CA-0259,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+CA-0260-E1,CA-0260,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0260-E2,CA-0260,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0261-E1,CA-0261,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0261-E2,CA-0261,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0262-E1,CA-0262,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0262-E2,CA-0262,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0263-E1,CA-0263,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0263-E2,CA-0263,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0264-E1,CA-0264,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0264-E2,CA-0264,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0265-E1,CA-0265,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0265-E2,CA-0265,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0266-E1,CA-0266,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+CA-0266-E2,CA-0266,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0267-E1,CA-0267,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+CA-0267-E2,CA-0267,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0268-E1,CA-0268,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+CA-0268-E2,CA-0268,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0269-E1,CA-0269,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0269-E2,CA-0269,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0270-E1,CA-0270,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0270-E2,CA-0270,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+CA-0271-E1,CA-0271,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0271-E2,CA-0271,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+CA-0272-E1,CA-0272,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0272-E2,CA-0272,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0273-E1,CA-0273,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0273-E2,CA-0273,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+CA-0274-E1,CA-0274,institution,Placement coordinators reported difficulty securing enough supervised placements.,,simulated_college_report
+CA-0274-E2,CA-0274,institution,Advisory members recommended updating coursework to reflect workplace tools.,,simulated_college_report
+CA-0275-E1,CA-0275,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0275-E2,CA-0275,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0276-E1,CA-0276,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0276-E2,CA-0276,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0277-E1,CA-0277,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0277-E2,CA-0277,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+CA-0278-E1,CA-0278,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0278-E2,CA-0278,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0279-E1,CA-0279,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0279-E2,CA-0279,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+CA-0280-E1,CA-0280,institution,Students requested more help translating project work into examples for interviews.,,simulated_college_report
+CA-0280-E2,CA-0280,institution,The career office identified a need for stronger interview preparation.,,simulated_college_report
+CA-0281-E1,CA-0281,institution,The career office identified a need for stronger interview preparation.,career_readiness,simulated_college_report
+CA-0281-E2,CA-0281,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0282-E1,CA-0282,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0282-E2,CA-0282,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+CA-0283-E1,CA-0283,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+CA-0283-E2,CA-0283,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0284-E1,CA-0284,institution,Advising staff reported demand for interview practice and portfolio feedback.,,simulated_college_report
+CA-0284-E2,CA-0284,institution,Staff identified a need to increase industry participation in career fairs.,,simulated_college_report
+CA-0285-E1,CA-0285,institution,Students requested more help translating project work into examples for interviews.,career_readiness,simulated_college_report
+CA-0285-E2,CA-0285,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+CA-0286-E1,CA-0286,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+CA-0286-E2,CA-0286,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+CA-0287-E1,CA-0287,institution,The annual plan prioritized adding employers who can supervise work placements.,,simulated_college_report
+CA-0287-E2,CA-0287,institution,The partnership team aims to add employers to its recruiting network.,,simulated_college_report
+CA-0288-E1,CA-0288,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0288-E2,CA-0288,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0289-E1,CA-0289,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0289-E2,CA-0289,institution,Staff identified a need to increase industry participation in career fairs.,employer_engagement,simulated_college_report
+CA-0290-E1,CA-0290,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0290-E2,CA-0290,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0291-E1,CA-0291,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0291-E2,CA-0291,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+CA-0292-E1,CA-0292,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0292-E2,CA-0292,institution,The partnership team aims to add employers to its recruiting network.,employer_engagement,simulated_college_report
+CA-0293-E1,CA-0293,institution,The college plans to expand employer participation in recruiting events.,employer_engagement,simulated_college_report
+CA-0293-E2,CA-0293,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0294-E1,CA-0294,institution,Students requested more help translating project work into examples for interviews.,,simulated_college_report
+CA-0294-E2,CA-0294,institution,Employer feedback highlighted a gap between coursework and job requirements.,,simulated_college_report
+CA-0295-E1,CA-0295,institution,Several programs cited a shortage of placement hosts for the upcoming term.,placement_capacity,simulated_college_report
+CA-0295-E2,CA-0295,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0296-E1,CA-0296,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report
+CA-0296-E2,CA-0296,institution,Advisory members recommended updating coursework to reflect workplace tools.,skills_alignment,simulated_college_report
+CA-0297-E1,CA-0297,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0297-E2,CA-0297,institution,Placement coordinators reported difficulty securing enough supervised placements.,placement_capacity,simulated_college_report
+CA-0298-E1,CA-0298,institution,Employer feedback highlighted a gap between coursework and job requirements.,skills_alignment,simulated_college_report
+CA-0298-E2,CA-0298,institution,The annual plan prioritized adding employers who can supervise work placements.,placement_capacity,simulated_college_report
+CA-0299-E1,CA-0299,institution,An employer panel asked for stronger applied analytics and communication skills.,,simulated_college_report
+CA-0299-E2,CA-0299,institution,Employer feedback highlighted a gap between coursework and job requirements.,,simulated_college_report
+CA-0300-E1,CA-0300,institution,An employer panel asked for stronger applied analytics and communication skills.,skills_alignment,simulated_college_report
+CA-0300-E2,CA-0300,institution,Advising staff reported demand for interview practice and portfolio feedback.,career_readiness,simulated_college_report

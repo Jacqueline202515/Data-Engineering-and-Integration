@@ -1,0 +1,601 @@
+institution_id,institution_name,country,institution_type,primary_region,primary_city,split_group
+US-0001,Fictional Seattle Institute 001,US,university,WA,Seattle,train
+US-0002,Fictional Los Angeles Institute 002,US,university,CA,Los Angeles,train
+US-0003,Fictional Los Angeles Institute 003,US,public_college,CA,Los Angeles,train
+US-0004,Fictional New York Institute 004,US,public_college,NY,New York,train
+US-0005,Fictional Austin Institute 005,US,private_career_college,TX,Austin,validation
+US-0006,Fictional Los Angeles Institute 006,US,university,CA,Los Angeles,validation
+US-0007,Fictional Chicago Institute 007,US,private_career_college,IL,Chicago,test
+US-0008,Fictional New York Institute 008,US,university,NY,New York,train
+US-0009,Fictional Seattle Institute 009,US,private_career_college,WA,Seattle,train
+US-0010,Fictional Dallas Institute 010,US,private_career_college,TX,Dallas,score
+US-0011,Fictional San Jose Institute 011,US,public_college,CA,San Jose,train
+US-0012,Fictional Spokane Institute 012,US,public_college,WA,Spokane,train
+US-0013,Fictional New York Institute 013,US,public_college,NY,New York,train
+US-0014,Fictional Peoria Institute 014,US,private_career_college,IL,Peoria,score
+US-0015,Fictional Seattle Institute 015,US,university,WA,Seattle,score
+US-0016,Fictional Peoria Institute 016,US,university,IL,Peoria,score
+US-0017,Fictional New York Institute 017,US,private_career_college,NY,New York,score
+US-0018,Fictional San Jose Institute 018,US,private_career_college,CA,San Jose,train
+US-0019,Fictional Chicago Institute 019,US,university,IL,Chicago,train
+US-0020,Fictional Dallas Institute 020,US,public_college,TX,Dallas,score
+US-0021,Fictional Chicago Institute 021,US,university,IL,Chicago,train
+US-0022,Fictional Los Angeles Institute 022,US,university,CA,Los Angeles,validation
+US-0023,Fictional New York Institute 023,US,public_college,NY,New York,test
+US-0024,Fictional Seattle Institute 024,US,private_career_college,WA,Seattle,validation
+US-0025,Fictional Spokane Institute 025,US,university,WA,Spokane,train
+US-0026,Fictional Dallas Institute 026,US,public_college,TX,Dallas,train
+US-0027,Fictional Dallas Institute 027,US,private_career_college,TX,Dallas,test
+US-0028,Fictional Worcester Institute 028,US,private_career_college,MA,Worcester,validation
+US-0029,Fictional New York Institute 029,US,university,NY,New York,validation
+US-0030,Fictional Spokane Institute 030,US,university,WA,Spokane,score
+US-0031,Fictional Chicago Institute 031,US,university,IL,Chicago,train
+US-0032,Fictional Dallas Institute 032,US,private_career_college,TX,Dallas,train
+US-0033,Fictional Dallas Institute 033,US,private_career_college,TX,Dallas,validation
+US-0034,Fictional Spokane Institute 034,US,university,WA,Spokane,train
+US-0035,Fictional Boston Institute 035,US,public_college,MA,Boston,train
+US-0036,Fictional Boston Institute 036,US,university,MA,Boston,score
+US-0037,Fictional New York Institute 037,US,public_college,NY,New York,train
+US-0038,Fictional Austin Institute 038,US,private_career_college,TX,Austin,test
+US-0039,Fictional Dallas Institute 039,US,university,TX,Dallas,train
+US-0040,Fictional Worcester Institute 040,US,private_career_college,MA,Worcester,train
+US-0041,Fictional Chicago Institute 041,US,university,IL,Chicago,train
+US-0042,Fictional Austin Institute 042,US,public_college,TX,Austin,train
+US-0043,Fictional Seattle Institute 043,US,public_college,WA,Seattle,train
+US-0044,Fictional San Jose Institute 044,US,university,CA,San Jose,train
+US-0045,Fictional Peoria Institute 045,US,public_college,IL,Peoria,train
+US-0046,Fictional Buffalo Institute 046,US,public_college,NY,Buffalo,score
+US-0047,Fictional Chicago Institute 047,US,university,IL,Chicago,train
+US-0048,Fictional New York Institute 048,US,public_college,NY,New York,test
+US-0049,Fictional Worcester Institute 049,US,public_college,MA,Worcester,score
+US-0050,Fictional Los Angeles Institute 050,US,public_college,CA,Los Angeles,train
+US-0051,Fictional Austin Institute 051,US,public_college,TX,Austin,train
+US-0052,Fictional Peoria Institute 052,US,private_career_college,IL,Peoria,train
+US-0053,Fictional Buffalo Institute 053,US,university,NY,Buffalo,train
+US-0054,Fictional Austin Institute 054,US,university,TX,Austin,test
+US-0055,Fictional San Jose Institute 055,US,public_college,CA,San Jose,train
+US-0056,Fictional Chicago Institute 056,US,university,IL,Chicago,train
+US-0057,Fictional Dallas Institute 057,US,public_college,TX,Dallas,train
+US-0058,Fictional Chicago Institute 058,US,private_career_college,IL,Chicago,test
+US-0059,Fictional Dallas Institute 059,US,private_career_college,TX,Dallas,train
+US-0060,Fictional Los Angeles Institute 060,US,public_college,CA,Los Angeles,test
+US-0061,Fictional New York Institute 061,US,public_college,NY,New York,train
+US-0062,Fictional Chicago Institute 062,US,public_college,IL,Chicago,test
+US-0063,Fictional Spokane Institute 063,US,private_career_college,WA,Spokane,validation
+US-0064,Fictional New York Institute 064,US,university,NY,New York,train
+US-0065,Fictional New York Institute 065,US,university,NY,New York,train
+US-0066,Fictional Buffalo Institute 066,US,public_college,NY,Buffalo,validation
+US-0067,Fictional Dallas Institute 067,US,public_college,TX,Dallas,validation
+US-0068,Fictional Seattle Institute 068,US,public_college,WA,Seattle,score
+US-0069,Fictional Dallas Institute 069,US,public_college,TX,Dallas,train
+US-0070,Fictional Worcester Institute 070,US,public_college,MA,Worcester,test
+US-0071,Fictional San Jose Institute 071,US,public_college,CA,San Jose,train
+US-0072,Fictional Austin Institute 072,US,university,TX,Austin,train
+US-0073,Fictional Boston Institute 073,US,university,MA,Boston,train
+US-0074,Fictional Boston Institute 074,US,private_career_college,MA,Boston,test
+US-0075,Fictional Seattle Institute 075,US,private_career_college,WA,Seattle,test
+US-0076,Fictional Dallas Institute 076,US,public_college,TX,Dallas,train
+US-0077,Fictional New York Institute 077,US,university,NY,New York,train
+US-0078,Fictional Worcester Institute 078,US,private_career_college,MA,Worcester,test
+US-0079,Fictional San Jose Institute 079,US,private_career_college,CA,San Jose,validation
+US-0080,Fictional San Jose Institute 080,US,private_career_college,CA,San Jose,train
+US-0081,Fictional Boston Institute 081,US,university,MA,Boston,train
+US-0082,Fictional Spokane Institute 082,US,private_career_college,WA,Spokane,test
+US-0083,Fictional Seattle Institute 083,US,university,WA,Seattle,train
+US-0084,Fictional Spokane Institute 084,US,public_college,WA,Spokane,validation
+US-0085,Fictional Worcester Institute 085,US,private_career_college,MA,Worcester,test
+US-0086,Fictional Boston Institute 086,US,private_career_college,MA,Boston,train
+US-0087,Fictional Spokane Institute 087,US,private_career_college,WA,Spokane,train
+US-0088,Fictional Peoria Institute 088,US,private_career_college,IL,Peoria,test
+US-0089,Fictional Boston Institute 089,US,university,MA,Boston,validation
+US-0090,Fictional San Jose Institute 090,US,private_career_college,CA,San Jose,train
+US-0091,Fictional Seattle Institute 091,US,university,WA,Seattle,train
+US-0092,Fictional Dallas Institute 092,US,private_career_college,TX,Dallas,validation
+US-0093,Fictional San Jose Institute 093,US,public_college,CA,San Jose,train
+US-0094,Fictional Dallas Institute 094,US,public_college,TX,Dallas,validation
+US-0095,Fictional Dallas Institute 095,US,university,TX,Dallas,train
+US-0096,Fictional Boston Institute 096,US,public_college,MA,Boston,validation
+US-0097,Fictional New York Institute 097,US,public_college,NY,New York,train
+US-0098,Fictional Dallas Institute 098,US,university,TX,Dallas,train
+US-0099,Fictional Peoria Institute 099,US,public_college,IL,Peoria,score
+US-0100,Fictional Peoria Institute 100,US,private_career_college,IL,Peoria,train
+US-0101,Fictional Los Angeles Institute 101,US,public_college,CA,Los Angeles,train
+US-0102,Fictional Peoria Institute 102,US,public_college,IL,Peoria,train
+US-0103,Fictional Chicago Institute 103,US,public_college,IL,Chicago,test
+US-0104,Fictional Los Angeles Institute 104,US,private_career_college,CA,Los Angeles,validation
+US-0105,Fictional Worcester Institute 105,US,private_career_college,MA,Worcester,score
+US-0106,Fictional Dallas Institute 106,US,private_career_college,TX,Dallas,validation
+US-0107,Fictional Buffalo Institute 107,US,public_college,NY,Buffalo,validation
+US-0108,Fictional Chicago Institute 108,US,public_college,IL,Chicago,train
+US-0109,Fictional Dallas Institute 109,US,private_career_college,TX,Dallas,score
+US-0110,Fictional Chicago Institute 110,US,university,IL,Chicago,test
+US-0111,Fictional Dallas Institute 111,US,public_college,TX,Dallas,test
+US-0112,Fictional Spokane Institute 112,US,university,WA,Spokane,train
+US-0113,Fictional Peoria Institute 113,US,university,IL,Peoria,train
+US-0114,Fictional Chicago Institute 114,US,private_career_college,IL,Chicago,train
+US-0115,Fictional Spokane Institute 115,US,university,WA,Spokane,train
+US-0116,Fictional Buffalo Institute 116,US,private_career_college,NY,Buffalo,test
+US-0117,Fictional San Jose Institute 117,US,university,CA,San Jose,train
+US-0118,Fictional Los Angeles Institute 118,US,public_college,CA,Los Angeles,score
+US-0119,Fictional Worcester Institute 119,US,public_college,MA,Worcester,train
+US-0120,Fictional Los Angeles Institute 120,US,public_college,CA,Los Angeles,validation
+US-0121,Fictional Los Angeles Institute 121,US,university,CA,Los Angeles,train
+US-0122,Fictional Los Angeles Institute 122,US,private_career_college,CA,Los Angeles,train
+US-0123,Fictional Austin Institute 123,US,private_career_college,TX,Austin,train
+US-0124,Fictional Worcester Institute 124,US,public_college,MA,Worcester,train
+US-0125,Fictional New York Institute 125,US,university,NY,New York,train
+US-0126,Fictional Spokane Institute 126,US,private_career_college,WA,Spokane,train
+US-0127,Fictional New York Institute 127,US,university,NY,New York,train
+US-0128,Fictional San Jose Institute 128,US,public_college,CA,San Jose,train
+US-0129,Fictional Chicago Institute 129,US,private_career_college,IL,Chicago,train
+US-0130,Fictional Worcester Institute 130,US,public_college,MA,Worcester,train
+US-0131,Fictional San Jose Institute 131,US,private_career_college,CA,San Jose,train
+US-0132,Fictional Peoria Institute 132,US,public_college,IL,Peoria,train
+US-0133,Fictional Worcester Institute 133,US,public_college,MA,Worcester,score
+US-0134,Fictional Spokane Institute 134,US,public_college,WA,Spokane,train
+US-0135,Fictional Peoria Institute 135,US,private_career_college,IL,Peoria,validation
+US-0136,Fictional San Jose Institute 136,US,private_career_college,CA,San Jose,train
+US-0137,Fictional Los Angeles Institute 137,US,private_career_college,CA,Los Angeles,test
+US-0138,Fictional Boston Institute 138,US,public_college,MA,Boston,train
+US-0139,Fictional Seattle Institute 139,US,private_career_college,WA,Seattle,train
+US-0140,Fictional Boston Institute 140,US,private_career_college,MA,Boston,train
+US-0141,Fictional Seattle Institute 141,US,public_college,WA,Seattle,score
+US-0142,Fictional San Jose Institute 142,US,university,CA,San Jose,train
+US-0143,Fictional Spokane Institute 143,US,private_career_college,WA,Spokane,test
+US-0144,Fictional Buffalo Institute 144,US,private_career_college,NY,Buffalo,validation
+US-0145,Fictional Dallas Institute 145,US,private_career_college,TX,Dallas,train
+US-0146,Fictional Dallas Institute 146,US,private_career_college,TX,Dallas,train
+US-0147,Fictional Chicago Institute 147,US,private_career_college,IL,Chicago,score
+US-0148,Fictional Chicago Institute 148,US,university,IL,Chicago,validation
+US-0149,Fictional San Jose Institute 149,US,university,CA,San Jose,test
+US-0150,Fictional Chicago Institute 150,US,public_college,IL,Chicago,train
+US-0151,Fictional New York Institute 151,US,public_college,NY,New York,train
+US-0152,Fictional New York Institute 152,US,private_career_college,NY,New York,train
+US-0153,Fictional New York Institute 153,US,university,NY,New York,train
+US-0154,Fictional Chicago Institute 154,US,university,IL,Chicago,train
+US-0155,Fictional Boston Institute 155,US,private_career_college,MA,Boston,train
+US-0156,Fictional Los Angeles Institute 156,US,public_college,CA,Los Angeles,train
+US-0157,Fictional New York Institute 157,US,public_college,NY,New York,train
+US-0158,Fictional Spokane Institute 158,US,public_college,WA,Spokane,validation
+US-0159,Fictional New York Institute 159,US,public_college,NY,New York,train
+US-0160,Fictional Peoria Institute 160,US,private_career_college,IL,Peoria,train
+US-0161,Fictional Boston Institute 161,US,university,MA,Boston,train
+US-0162,Fictional Austin Institute 162,US,public_college,TX,Austin,validation
+US-0163,Fictional Dallas Institute 163,US,public_college,TX,Dallas,score
+US-0164,Fictional Worcester Institute 164,US,public_college,MA,Worcester,train
+US-0165,Fictional New York Institute 165,US,private_career_college,NY,New York,score
+US-0166,Fictional Austin Institute 166,US,private_career_college,TX,Austin,train
+US-0167,Fictional Spokane Institute 167,US,public_college,WA,Spokane,train
+US-0168,Fictional Spokane Institute 168,US,public_college,WA,Spokane,train
+US-0169,Fictional Peoria Institute 169,US,university,IL,Peoria,train
+US-0170,Fictional Peoria Institute 170,US,university,IL,Peoria,train
+US-0171,Fictional Peoria Institute 171,US,public_college,IL,Peoria,test
+US-0172,Fictional Buffalo Institute 172,US,private_career_college,NY,Buffalo,test
+US-0173,Fictional Seattle Institute 173,US,university,WA,Seattle,test
+US-0174,Fictional Dallas Institute 174,US,private_career_college,TX,Dallas,train
+US-0175,Fictional San Jose Institute 175,US,university,CA,San Jose,validation
+US-0176,Fictional Spokane Institute 176,US,public_college,WA,Spokane,test
+US-0177,Fictional San Jose Institute 177,US,private_career_college,CA,San Jose,test
+US-0178,Fictional Buffalo Institute 178,US,public_college,NY,Buffalo,validation
+US-0179,Fictional Seattle Institute 179,US,university,WA,Seattle,test
+US-0180,Fictional New York Institute 180,US,public_college,NY,New York,train
+US-0181,Fictional Peoria Institute 181,US,private_career_college,IL,Peoria,test
+US-0182,Fictional Chicago Institute 182,US,university,IL,Chicago,train
+US-0183,Fictional Los Angeles Institute 183,US,public_college,CA,Los Angeles,validation
+US-0184,Fictional Chicago Institute 184,US,public_college,IL,Chicago,train
+US-0185,Fictional Austin Institute 185,US,university,TX,Austin,test
+US-0186,Fictional Boston Institute 186,US,private_career_college,MA,Boston,train
+US-0187,Fictional Worcester Institute 187,US,university,MA,Worcester,train
+US-0188,Fictional Boston Institute 188,US,private_career_college,MA,Boston,test
+US-0189,Fictional Spokane Institute 189,US,university,WA,Spokane,train
+US-0190,Fictional Spokane Institute 190,US,public_college,WA,Spokane,test
+US-0191,Fictional Los Angeles Institute 191,US,university,CA,Los Angeles,train
+US-0192,Fictional Spokane Institute 192,US,public_college,WA,Spokane,train
+US-0193,Fictional Boston Institute 193,US,public_college,MA,Boston,train
+US-0194,Fictional Spokane Institute 194,US,university,WA,Spokane,score
+US-0195,Fictional New York Institute 195,US,university,NY,New York,test
+US-0196,Fictional Chicago Institute 196,US,public_college,IL,Chicago,score
+US-0197,Fictional Austin Institute 197,US,university,TX,Austin,train
+US-0198,Fictional Dallas Institute 198,US,public_college,TX,Dallas,train
+US-0199,Fictional Peoria Institute 199,US,university,IL,Peoria,train
+US-0200,Fictional San Jose Institute 200,US,public_college,CA,San Jose,train
+US-0201,Fictional Boston Institute 201,US,university,MA,Boston,train
+US-0202,Fictional Los Angeles Institute 202,US,university,CA,Los Angeles,train
+US-0203,Fictional Spokane Institute 203,US,public_college,WA,Spokane,train
+US-0204,Fictional Seattle Institute 204,US,private_career_college,WA,Seattle,test
+US-0205,Fictional Worcester Institute 205,US,private_career_college,MA,Worcester,validation
+US-0206,Fictional New York Institute 206,US,private_career_college,NY,New York,train
+US-0207,Fictional New York Institute 207,US,university,NY,New York,train
+US-0208,Fictional Chicago Institute 208,US,university,IL,Chicago,score
+US-0209,Fictional Peoria Institute 209,US,public_college,IL,Peoria,train
+US-0210,Fictional Seattle Institute 210,US,private_career_college,WA,Seattle,validation
+US-0211,Fictional Austin Institute 211,US,public_college,TX,Austin,train
+US-0212,Fictional Spokane Institute 212,US,private_career_college,WA,Spokane,train
+US-0213,Fictional Seattle Institute 213,US,university,WA,Seattle,test
+US-0214,Fictional Spokane Institute 214,US,university,WA,Spokane,train
+US-0215,Fictional Los Angeles Institute 215,US,private_career_college,CA,Los Angeles,train
+US-0216,Fictional Los Angeles Institute 216,US,public_college,CA,Los Angeles,validation
+US-0217,Fictional Dallas Institute 217,US,university,TX,Dallas,train
+US-0218,Fictional Peoria Institute 218,US,public_college,IL,Peoria,train
+US-0219,Fictional New York Institute 219,US,university,NY,New York,validation
+US-0220,Fictional Los Angeles Institute 220,US,public_college,CA,Los Angeles,train
+US-0221,Fictional Peoria Institute 221,US,university,IL,Peoria,train
+US-0222,Fictional Austin Institute 222,US,university,TX,Austin,score
+US-0223,Fictional San Jose Institute 223,US,public_college,CA,San Jose,validation
+US-0224,Fictional Spokane Institute 224,US,private_career_college,WA,Spokane,train
+US-0225,Fictional Peoria Institute 225,US,private_career_college,IL,Peoria,score
+US-0226,Fictional Los Angeles Institute 226,US,private_career_college,CA,Los Angeles,score
+US-0227,Fictional Spokane Institute 227,US,private_career_college,WA,Spokane,train
+US-0228,Fictional San Jose Institute 228,US,university,CA,San Jose,train
+US-0229,Fictional Worcester Institute 229,US,university,MA,Worcester,train
+US-0230,Fictional Chicago Institute 230,US,public_college,IL,Chicago,score
+US-0231,Fictional Buffalo Institute 231,US,university,NY,Buffalo,train
+US-0232,Fictional Chicago Institute 232,US,university,IL,Chicago,train
+US-0233,Fictional Worcester Institute 233,US,public_college,MA,Worcester,train
+US-0234,Fictional Buffalo Institute 234,US,university,NY,Buffalo,score
+US-0235,Fictional Boston Institute 235,US,private_career_college,MA,Boston,score
+US-0236,Fictional Worcester Institute 236,US,private_career_college,MA,Worcester,score
+US-0237,Fictional Los Angeles Institute 237,US,private_career_college,CA,Los Angeles,train
+US-0238,Fictional Austin Institute 238,US,public_college,TX,Austin,train
+US-0239,Fictional New York Institute 239,US,private_career_college,NY,New York,train
+US-0240,Fictional Spokane Institute 240,US,public_college,WA,Spokane,validation
+US-0241,Fictional Austin Institute 241,US,private_career_college,TX,Austin,train
+US-0242,Fictional Peoria Institute 242,US,university,IL,Peoria,score
+US-0243,Fictional Dallas Institute 243,US,university,TX,Dallas,train
+US-0244,Fictional Austin Institute 244,US,private_career_college,TX,Austin,score
+US-0245,Fictional Peoria Institute 245,US,public_college,IL,Peoria,train
+US-0246,Fictional Seattle Institute 246,US,private_career_college,WA,Seattle,test
+US-0247,Fictional Chicago Institute 247,US,public_college,IL,Chicago,train
+US-0248,Fictional Spokane Institute 248,US,private_career_college,WA,Spokane,train
+US-0249,Fictional Peoria Institute 249,US,university,IL,Peoria,validation
+US-0250,Fictional Buffalo Institute 250,US,private_career_college,NY,Buffalo,score
+US-0251,Fictional San Jose Institute 251,US,private_career_college,CA,San Jose,train
+US-0252,Fictional Spokane Institute 252,US,private_career_college,WA,Spokane,train
+US-0253,Fictional Peoria Institute 253,US,public_college,IL,Peoria,train
+US-0254,Fictional Buffalo Institute 254,US,university,NY,Buffalo,train
+US-0255,Fictional Chicago Institute 255,US,private_career_college,IL,Chicago,test
+US-0256,Fictional New York Institute 256,US,university,NY,New York,score
+US-0257,Fictional Los Angeles Institute 257,US,public_college,CA,Los Angeles,train
+US-0258,Fictional Chicago Institute 258,US,university,IL,Chicago,train
+US-0259,Fictional Austin Institute 259,US,public_college,TX,Austin,train
+US-0260,Fictional San Jose Institute 260,US,public_college,CA,San Jose,validation
+US-0261,Fictional Chicago Institute 261,US,public_college,IL,Chicago,test
+US-0262,Fictional Chicago Institute 262,US,public_college,IL,Chicago,train
+US-0263,Fictional Boston Institute 263,US,university,MA,Boston,train
+US-0264,Fictional Spokane Institute 264,US,university,WA,Spokane,validation
+US-0265,Fictional Peoria Institute 265,US,private_career_college,IL,Peoria,train
+US-0266,Fictional San Jose Institute 266,US,public_college,CA,San Jose,train
+US-0267,Fictional Buffalo Institute 267,US,university,NY,Buffalo,train
+US-0268,Fictional Seattle Institute 268,US,private_career_college,WA,Seattle,train
+US-0269,Fictional Spokane Institute 269,US,private_career_college,WA,Spokane,train
+US-0270,Fictional Austin Institute 270,US,university,TX,Austin,train
+US-0271,Fictional San Jose Institute 271,US,private_career_college,CA,San Jose,train
+US-0272,Fictional Peoria Institute 272,US,university,IL,Peoria,score
+US-0273,Fictional New York Institute 273,US,private_career_college,NY,New York,train
+US-0274,Fictional Spokane Institute 274,US,university,WA,Spokane,train
+US-0275,Fictional Spokane Institute 275,US,public_college,WA,Spokane,score
+US-0276,Fictional Chicago Institute 276,US,private_career_college,IL,Chicago,train
+US-0277,Fictional Boston Institute 277,US,university,MA,Boston,score
+US-0278,Fictional Spokane Institute 278,US,public_college,WA,Spokane,validation
+US-0279,Fictional Buffalo Institute 279,US,private_career_college,NY,Buffalo,train
+US-0280,Fictional Austin Institute 280,US,private_career_college,TX,Austin,train
+US-0281,Fictional Dallas Institute 281,US,university,TX,Dallas,train
+US-0282,Fictional Peoria Institute 282,US,university,IL,Peoria,train
+US-0283,Fictional Peoria Institute 283,US,university,IL,Peoria,train
+US-0284,Fictional Peoria Institute 284,US,public_college,IL,Peoria,score
+US-0285,Fictional Boston Institute 285,US,university,MA,Boston,validation
+US-0286,Fictional San Jose Institute 286,US,private_career_college,CA,San Jose,train
+US-0287,Fictional Buffalo Institute 287,US,private_career_college,NY,Buffalo,train
+US-0288,Fictional Austin Institute 288,US,public_college,TX,Austin,train
+US-0289,Fictional Buffalo Institute 289,US,public_college,NY,Buffalo,score
+US-0290,Fictional Buffalo Institute 290,US,private_career_college,NY,Buffalo,score
+US-0291,Fictional Spokane Institute 291,US,university,WA,Spokane,train
+US-0292,Fictional Austin Institute 292,US,university,TX,Austin,train
+US-0293,Fictional Los Angeles Institute 293,US,university,CA,Los Angeles,validation
+US-0294,Fictional New York Institute 294,US,private_career_college,NY,New York,test
+US-0295,Fictional Worcester Institute 295,US,private_career_college,MA,Worcester,train
+US-0296,Fictional New York Institute 296,US,public_college,NY,New York,train
+US-0297,Fictional Los Angeles Institute 297,US,university,CA,Los Angeles,train
+US-0298,Fictional Buffalo Institute 298,US,university,NY,Buffalo,train
+US-0299,Fictional Peoria Institute 299,US,public_college,IL,Peoria,train
+US-0300,Fictional Chicago Institute 300,US,private_career_college,IL,Chicago,train
+CA-0001,Fictional Winnipeg Institute 001,CA,private_career_college,MB,Winnipeg,train
+CA-0002,Fictional Vancouver Institute 002,CA,private_career_college,BC,Vancouver,train
+CA-0003,Fictional Halifax Institute 003,CA,private_career_college,NS,Halifax,validation
+CA-0004,Fictional Sydney Institute 004,CA,university,NS,Sydney,train
+CA-0005,Fictional Montréal Institute 005,CA,private_career_college,QC,Montréal,train
+CA-0006,Fictional Montréal Institute 006,CA,public_college,QC,Montréal,test
+CA-0007,Fictional Brandon Institute 007,CA,public_college,MB,Brandon,train
+CA-0008,Fictional Québec City Institute 008,CA,university,QC,Québec City,train
+CA-0009,Fictional Québec City Institute 009,CA,private_career_college,QC,Québec City,score
+CA-0010,Fictional Calgary Institute 010,CA,university,AB,Calgary,train
+CA-0011,Fictional Edmonton Institute 011,CA,university,AB,Edmonton,train
+CA-0012,Fictional Winnipeg Institute 012,CA,private_career_college,MB,Winnipeg,test
+CA-0013,Fictional Sydney Institute 013,CA,private_career_college,NS,Sydney,train
+CA-0014,Fictional Vancouver Institute 014,CA,public_college,BC,Vancouver,validation
+CA-0015,Fictional Vancouver Institute 015,CA,public_college,BC,Vancouver,train
+CA-0016,Fictional Sydney Institute 016,CA,public_college,NS,Sydney,score
+CA-0017,Fictional Montréal Institute 017,CA,private_career_college,QC,Montréal,train
+CA-0018,Fictional Victoria Institute 018,CA,public_college,BC,Victoria,train
+CA-0019,Fictional Sydney Institute 019,CA,private_career_college,NS,Sydney,train
+CA-0020,Fictional Québec City Institute 020,CA,university,QC,Québec City,train
+CA-0021,Fictional Vancouver Institute 021,CA,public_college,BC,Vancouver,train
+CA-0022,Fictional Ottawa Institute 022,CA,public_college,ON,Ottawa,train
+CA-0023,Fictional Edmonton Institute 023,CA,university,AB,Edmonton,validation
+CA-0024,Fictional Ottawa Institute 024,CA,university,ON,Ottawa,score
+CA-0025,Fictional Edmonton Institute 025,CA,public_college,AB,Edmonton,train
+CA-0026,Fictional Montréal Institute 026,CA,university,QC,Montréal,test
+CA-0027,Fictional Victoria Institute 027,CA,public_college,BC,Victoria,train
+CA-0028,Fictional Halifax Institute 028,CA,public_college,NS,Halifax,score
+CA-0029,Fictional Montréal Institute 029,CA,public_college,QC,Montréal,test
+CA-0030,Fictional Toronto Institute 030,CA,private_career_college,ON,Toronto,test
+CA-0031,Fictional Ottawa Institute 031,CA,university,ON,Ottawa,test
+CA-0032,Fictional Calgary Institute 032,CA,university,AB,Calgary,train
+CA-0033,Fictional Sydney Institute 033,CA,public_college,NS,Sydney,test
+CA-0034,Fictional Sydney Institute 034,CA,public_college,NS,Sydney,test
+CA-0035,Fictional Vancouver Institute 035,CA,public_college,BC,Vancouver,validation
+CA-0036,Fictional Québec City Institute 036,CA,private_career_college,QC,Québec City,train
+CA-0037,Fictional Winnipeg Institute 037,CA,university,MB,Winnipeg,test
+CA-0038,Fictional Halifax Institute 038,CA,private_career_college,NS,Halifax,train
+CA-0039,Fictional Montréal Institute 039,CA,public_college,QC,Montréal,train
+CA-0040,Fictional Brandon Institute 040,CA,university,MB,Brandon,train
+CA-0041,Fictional Vancouver Institute 041,CA,university,BC,Vancouver,train
+CA-0042,Fictional Brandon Institute 042,CA,university,MB,Brandon,train
+CA-0043,Fictional Sydney Institute 043,CA,private_career_college,NS,Sydney,train
+CA-0044,Fictional Vancouver Institute 044,CA,university,BC,Vancouver,score
+CA-0045,Fictional Halifax Institute 045,CA,university,NS,Halifax,validation
+CA-0046,Fictional Vancouver Institute 046,CA,university,BC,Vancouver,score
+CA-0047,Fictional Sydney Institute 047,CA,public_college,NS,Sydney,score
+CA-0048,Fictional Montréal Institute 048,CA,university,QC,Montréal,train
+CA-0049,Fictional Halifax Institute 049,CA,private_career_college,NS,Halifax,train
+CA-0050,Fictional Brandon Institute 050,CA,university,MB,Brandon,train
+CA-0051,Fictional Edmonton Institute 051,CA,private_career_college,AB,Edmonton,train
+CA-0052,Fictional Calgary Institute 052,CA,public_college,AB,Calgary,train
+CA-0053,Fictional Edmonton Institute 053,CA,university,AB,Edmonton,validation
+CA-0054,Fictional Ottawa Institute 054,CA,public_college,ON,Ottawa,train
+CA-0055,Fictional Sydney Institute 055,CA,private_career_college,NS,Sydney,train
+CA-0056,Fictional Calgary Institute 056,CA,private_career_college,AB,Calgary,train
+CA-0057,Fictional Edmonton Institute 057,CA,university,AB,Edmonton,test
+CA-0058,Fictional Ottawa Institute 058,CA,public_college,ON,Ottawa,train
+CA-0059,Fictional Victoria Institute 059,CA,university,BC,Victoria,train
+CA-0060,Fictional Montréal Institute 060,CA,private_career_college,QC,Montréal,train
+CA-0061,Fictional Ottawa Institute 061,CA,public_college,ON,Ottawa,train
+CA-0062,Fictional Edmonton Institute 062,CA,public_college,AB,Edmonton,train
+CA-0063,Fictional Edmonton Institute 063,CA,private_career_college,AB,Edmonton,train
+CA-0064,Fictional Montréal Institute 064,CA,public_college,QC,Montréal,train
+CA-0065,Fictional Calgary Institute 065,CA,private_career_college,AB,Calgary,validation
+CA-0066,Fictional Victoria Institute 066,CA,private_career_college,BC,Victoria,train
+CA-0067,Fictional Edmonton Institute 067,CA,public_college,AB,Edmonton,train
+CA-0068,Fictional Québec City Institute 068,CA,university,QC,Québec City,train
+CA-0069,Fictional Toronto Institute 069,CA,university,ON,Toronto,train
+CA-0070,Fictional Québec City Institute 070,CA,university,QC,Québec City,validation
+CA-0071,Fictional Ottawa Institute 071,CA,private_career_college,ON,Ottawa,train
+CA-0072,Fictional Sydney Institute 072,CA,public_college,NS,Sydney,train
+CA-0073,Fictional Calgary Institute 073,CA,university,AB,Calgary,score
+CA-0074,Fictional Montréal Institute 074,CA,public_college,QC,Montréal,train
+CA-0075,Fictional Sydney Institute 075,CA,private_career_college,NS,Sydney,train
+CA-0076,Fictional Winnipeg Institute 076,CA,university,MB,Winnipeg,train
+CA-0077,Fictional Vancouver Institute 077,CA,public_college,BC,Vancouver,train
+CA-0078,Fictional Ottawa Institute 078,CA,private_career_college,ON,Ottawa,test
+CA-0079,Fictional Edmonton Institute 079,CA,private_career_college,AB,Edmonton,score
+CA-0080,Fictional Victoria Institute 080,CA,public_college,BC,Victoria,train
+CA-0081,Fictional Edmonton Institute 081,CA,university,AB,Edmonton,train
+CA-0082,Fictional Québec City Institute 082,CA,private_career_college,QC,Québec City,train
+CA-0083,Fictional Ottawa Institute 083,CA,public_college,ON,Ottawa,train
+CA-0084,Fictional Montréal Institute 084,CA,public_college,QC,Montréal,train
+CA-0085,Fictional Ottawa Institute 085,CA,public_college,ON,Ottawa,train
+CA-0086,Fictional Victoria Institute 086,CA,private_career_college,BC,Victoria,train
+CA-0087,Fictional Calgary Institute 087,CA,university,AB,Calgary,test
+CA-0088,Fictional Ottawa Institute 088,CA,public_college,ON,Ottawa,score
+CA-0089,Fictional Ottawa Institute 089,CA,public_college,ON,Ottawa,score
+CA-0090,Fictional Montréal Institute 090,CA,private_career_college,QC,Montréal,train
+CA-0091,Fictional Calgary Institute 091,CA,private_career_college,AB,Calgary,score
+CA-0092,Fictional Victoria Institute 092,CA,public_college,BC,Victoria,train
+CA-0093,Fictional Ottawa Institute 093,CA,public_college,ON,Ottawa,score
+CA-0094,Fictional Vancouver Institute 094,CA,public_college,BC,Vancouver,test
+CA-0095,Fictional Edmonton Institute 095,CA,public_college,AB,Edmonton,score
+CA-0096,Fictional Brandon Institute 096,CA,public_college,MB,Brandon,score
+CA-0097,Fictional Brandon Institute 097,CA,university,MB,Brandon,score
+CA-0098,Fictional Vancouver Institute 098,CA,university,BC,Vancouver,train
+CA-0099,Fictional Sydney Institute 099,CA,private_career_college,NS,Sydney,test
+CA-0100,Fictional Vancouver Institute 100,CA,public_college,BC,Vancouver,validation
+CA-0101,Fictional Brandon Institute 101,CA,public_college,MB,Brandon,train
+CA-0102,Fictional Victoria Institute 102,CA,public_college,BC,Victoria,validation
+CA-0103,Fictional Victoria Institute 103,CA,private_career_college,BC,Victoria,train
+CA-0104,Fictional Québec City Institute 104,CA,university,QC,Québec City,validation
+CA-0105,Fictional Victoria Institute 105,CA,public_college,BC,Victoria,validation
+CA-0106,Fictional Ottawa Institute 106,CA,public_college,ON,Ottawa,train
+CA-0107,Fictional Sydney Institute 107,CA,university,NS,Sydney,test
+CA-0108,Fictional Calgary Institute 108,CA,private_career_college,AB,Calgary,train
+CA-0109,Fictional Ottawa Institute 109,CA,private_career_college,ON,Ottawa,score
+CA-0110,Fictional Winnipeg Institute 110,CA,private_career_college,MB,Winnipeg,validation
+CA-0111,Fictional Brandon Institute 111,CA,public_college,MB,Brandon,train
+CA-0112,Fictional Montréal Institute 112,CA,public_college,QC,Montréal,train
+CA-0113,Fictional Brandon Institute 113,CA,public_college,MB,Brandon,score
+CA-0114,Fictional Edmonton Institute 114,CA,private_career_college,AB,Edmonton,score
+CA-0115,Fictional Edmonton Institute 115,CA,private_career_college,AB,Edmonton,score
+CA-0116,Fictional Victoria Institute 116,CA,university,BC,Victoria,train
+CA-0117,Fictional Sydney Institute 117,CA,private_career_college,NS,Sydney,score
+CA-0118,Fictional Vancouver Institute 118,CA,public_college,BC,Vancouver,train
+CA-0119,Fictional Victoria Institute 119,CA,university,BC,Victoria,train
+CA-0120,Fictional Halifax Institute 120,CA,university,NS,Halifax,train
+CA-0121,Fictional Winnipeg Institute 121,CA,university,MB,Winnipeg,train
+CA-0122,Fictional Victoria Institute 122,CA,private_career_college,BC,Victoria,train
+CA-0123,Fictional Toronto Institute 123,CA,public_college,ON,Toronto,test
+CA-0124,Fictional Montréal Institute 124,CA,private_career_college,QC,Montréal,train
+CA-0125,Fictional Halifax Institute 125,CA,private_career_college,NS,Halifax,train
+CA-0126,Fictional Sydney Institute 126,CA,private_career_college,NS,Sydney,train
+CA-0127,Fictional Victoria Institute 127,CA,university,BC,Victoria,train
+CA-0128,Fictional Edmonton Institute 128,CA,private_career_college,AB,Edmonton,train
+CA-0129,Fictional Sydney Institute 129,CA,university,NS,Sydney,test
+CA-0130,Fictional Calgary Institute 130,CA,university,AB,Calgary,train
+CA-0131,Fictional Sydney Institute 131,CA,private_career_college,NS,Sydney,test
+CA-0132,Fictional Winnipeg Institute 132,CA,public_college,MB,Winnipeg,train
+CA-0133,Fictional Winnipeg Institute 133,CA,private_career_college,MB,Winnipeg,score
+CA-0134,Fictional Halifax Institute 134,CA,public_college,NS,Halifax,train
+CA-0135,Fictional Sydney Institute 135,CA,university,NS,Sydney,train
+CA-0136,Fictional Vancouver Institute 136,CA,public_college,BC,Vancouver,test
+CA-0137,Fictional Winnipeg Institute 137,CA,public_college,MB,Winnipeg,train
+CA-0138,Fictional Sydney Institute 138,CA,university,NS,Sydney,train
+CA-0139,Fictional Vancouver Institute 139,CA,university,BC,Vancouver,train
+CA-0140,Fictional Toronto Institute 140,CA,university,ON,Toronto,train
+CA-0141,Fictional Halifax Institute 141,CA,private_career_college,NS,Halifax,train
+CA-0142,Fictional Toronto Institute 142,CA,university,ON,Toronto,train
+CA-0143,Fictional Ottawa Institute 143,CA,public_college,ON,Ottawa,train
+CA-0144,Fictional Ottawa Institute 144,CA,university,ON,Ottawa,test
+CA-0145,Fictional Edmonton Institute 145,CA,university,AB,Edmonton,train
+CA-0146,Fictional Halifax Institute 146,CA,university,NS,Halifax,score
+CA-0147,Fictional Victoria Institute 147,CA,private_career_college,BC,Victoria,train
+CA-0148,Fictional Toronto Institute 148,CA,private_career_college,ON,Toronto,score
+CA-0149,Fictional Edmonton Institute 149,CA,private_career_college,AB,Edmonton,score
+CA-0150,Fictional Halifax Institute 150,CA,public_college,NS,Halifax,train
+CA-0151,Fictional Winnipeg Institute 151,CA,university,MB,Winnipeg,validation
+CA-0152,Fictional Montréal Institute 152,CA,public_college,QC,Montréal,validation
+CA-0153,Fictional Toronto Institute 153,CA,university,ON,Toronto,train
+CA-0154,Fictional Victoria Institute 154,CA,private_career_college,BC,Victoria,train
+CA-0155,Fictional Brandon Institute 155,CA,private_career_college,MB,Brandon,score
+CA-0156,Fictional Halifax Institute 156,CA,private_career_college,NS,Halifax,train
+CA-0157,Fictional Victoria Institute 157,CA,public_college,BC,Victoria,train
+CA-0158,Fictional Winnipeg Institute 158,CA,university,MB,Winnipeg,score
+CA-0159,Fictional Vancouver Institute 159,CA,university,BC,Vancouver,train
+CA-0160,Fictional Ottawa Institute 160,CA,public_college,ON,Ottawa,train
+CA-0161,Fictional Toronto Institute 161,CA,public_college,ON,Toronto,train
+CA-0162,Fictional Sydney Institute 162,CA,university,NS,Sydney,train
+CA-0163,Fictional Calgary Institute 163,CA,private_career_college,AB,Calgary,train
+CA-0164,Fictional Québec City Institute 164,CA,public_college,QC,Québec City,train
+CA-0165,Fictional Sydney Institute 165,CA,public_college,NS,Sydney,train
+CA-0166,Fictional Montréal Institute 166,CA,public_college,QC,Montréal,train
+CA-0167,Fictional Calgary Institute 167,CA,private_career_college,AB,Calgary,test
+CA-0168,Fictional Edmonton Institute 168,CA,university,AB,Edmonton,score
+CA-0169,Fictional Québec City Institute 169,CA,university,QC,Québec City,train
+CA-0170,Fictional Calgary Institute 170,CA,university,AB,Calgary,train
+CA-0171,Fictional Edmonton Institute 171,CA,public_college,AB,Edmonton,validation
+CA-0172,Fictional Halifax Institute 172,CA,university,NS,Halifax,train
+CA-0173,Fictional Ottawa Institute 173,CA,public_college,ON,Ottawa,train
+CA-0174,Fictional Victoria Institute 174,CA,university,BC,Victoria,train
+CA-0175,Fictional Vancouver Institute 175,CA,university,BC,Vancouver,score
+CA-0176,Fictional Vancouver Institute 176,CA,public_college,BC,Vancouver,train
+CA-0177,Fictional Victoria Institute 177,CA,private_career_college,BC,Victoria,test
+CA-0178,Fictional Winnipeg Institute 178,CA,university,MB,Winnipeg,train
+CA-0179,Fictional Sydney Institute 179,CA,university,NS,Sydney,train
+CA-0180,Fictional Ottawa Institute 180,CA,university,ON,Ottawa,validation
+CA-0181,Fictional Calgary Institute 181,CA,university,AB,Calgary,train
+CA-0182,Fictional Toronto Institute 182,CA,public_college,ON,Toronto,train
+CA-0183,Fictional Victoria Institute 183,CA,public_college,BC,Victoria,score
+CA-0184,Fictional Sydney Institute 184,CA,university,NS,Sydney,train
+CA-0185,Fictional Halifax Institute 185,CA,university,NS,Halifax,train
+CA-0186,Fictional Québec City Institute 186,CA,university,QC,Québec City,test
+CA-0187,Fictional Vancouver Institute 187,CA,university,BC,Vancouver,train
+CA-0188,Fictional Victoria Institute 188,CA,public_college,BC,Victoria,train
+CA-0189,Fictional Ottawa Institute 189,CA,university,ON,Ottawa,validation
+CA-0190,Fictional Sydney Institute 190,CA,public_college,NS,Sydney,test
+CA-0191,Fictional Calgary Institute 191,CA,university,AB,Calgary,test
+CA-0192,Fictional Québec City Institute 192,CA,private_career_college,QC,Québec City,train
+CA-0193,Fictional Brandon Institute 193,CA,university,MB,Brandon,validation
+CA-0194,Fictional Brandon Institute 194,CA,private_career_college,MB,Brandon,test
+CA-0195,Fictional Ottawa Institute 195,CA,private_career_college,ON,Ottawa,train
+CA-0196,Fictional Montréal Institute 196,CA,private_career_college,QC,Montréal,train
+CA-0197,Fictional Halifax Institute 197,CA,private_career_college,NS,Halifax,train
+CA-0198,Fictional Edmonton Institute 198,CA,university,AB,Edmonton,train
+CA-0199,Fictional Winnipeg Institute 199,CA,private_career_college,MB,Winnipeg,train
+CA-0200,Fictional Vancouver Institute 200,CA,private_career_college,BC,Vancouver,validation
+CA-0201,Fictional Québec City Institute 201,CA,private_career_college,QC,Québec City,train
+CA-0202,Fictional Victoria Institute 202,CA,university,BC,Victoria,train
+CA-0203,Fictional Edmonton Institute 203,CA,private_career_college,AB,Edmonton,train
+CA-0204,Fictional Brandon Institute 204,CA,public_college,MB,Brandon,train
+CA-0205,Fictional Brandon Institute 205,CA,public_college,MB,Brandon,test
+CA-0206,Fictional Calgary Institute 206,CA,public_college,AB,Calgary,validation
+CA-0207,Fictional Montréal Institute 207,CA,public_college,QC,Montréal,train
+CA-0208,Fictional Vancouver Institute 208,CA,private_career_college,BC,Vancouver,score
+CA-0209,Fictional Brandon Institute 209,CA,public_college,MB,Brandon,test
+CA-0210,Fictional Halifax Institute 210,CA,university,NS,Halifax,train
+CA-0211,Fictional Sydney Institute 211,CA,university,NS,Sydney,train
+CA-0212,Fictional Vancouver Institute 212,CA,public_college,BC,Vancouver,validation
+CA-0213,Fictional Montréal Institute 213,CA,university,QC,Montréal,train
+CA-0214,Fictional Sydney Institute 214,CA,private_career_college,NS,Sydney,train
+CA-0215,Fictional Calgary Institute 215,CA,university,AB,Calgary,train
+CA-0216,Fictional Vancouver Institute 216,CA,private_career_college,BC,Vancouver,train
+CA-0217,Fictional Ottawa Institute 217,CA,public_college,ON,Ottawa,train
+CA-0218,Fictional Vancouver Institute 218,CA,public_college,BC,Vancouver,train
+CA-0219,Fictional Victoria Institute 219,CA,university,BC,Victoria,train
+CA-0220,Fictional Halifax Institute 220,CA,university,NS,Halifax,validation
+CA-0221,Fictional Victoria Institute 221,CA,public_college,BC,Victoria,test
+CA-0222,Fictional Québec City Institute 222,CA,university,QC,Québec City,test
+CA-0223,Fictional Victoria Institute 223,CA,public_college,BC,Victoria,validation
+CA-0224,Fictional Ottawa Institute 224,CA,public_college,ON,Ottawa,test
+CA-0225,Fictional Calgary Institute 225,CA,private_career_college,AB,Calgary,train
+CA-0226,Fictional Montréal Institute 226,CA,public_college,QC,Montréal,validation
+CA-0227,Fictional Toronto Institute 227,CA,private_career_college,ON,Toronto,train
+CA-0228,Fictional Montréal Institute 228,CA,private_career_college,QC,Montréal,validation
+CA-0229,Fictional Toronto Institute 229,CA,private_career_college,ON,Toronto,train
+CA-0230,Fictional Sydney Institute 230,CA,public_college,NS,Sydney,test
+CA-0231,Fictional Ottawa Institute 231,CA,university,ON,Ottawa,validation
+CA-0232,Fictional Vancouver Institute 232,CA,private_career_college,BC,Vancouver,score
+CA-0233,Fictional Québec City Institute 233,CA,public_college,QC,Québec City,train
+CA-0234,Fictional Brandon Institute 234,CA,university,MB,Brandon,train
+CA-0235,Fictional Toronto Institute 235,CA,public_college,ON,Toronto,train
+CA-0236,Fictional Toronto Institute 236,CA,private_career_college,ON,Toronto,train
+CA-0237,Fictional Sydney Institute 237,CA,public_college,NS,Sydney,train
+CA-0238,Fictional Winnipeg Institute 238,CA,private_career_college,MB,Winnipeg,train
+CA-0239,Fictional Brandon Institute 239,CA,public_college,MB,Brandon,train
+CA-0240,Fictional Sydney Institute 240,CA,university,NS,Sydney,validation
+CA-0241,Fictional Halifax Institute 241,CA,public_college,NS,Halifax,validation
+CA-0242,Fictional Winnipeg Institute 242,CA,public_college,MB,Winnipeg,train
+CA-0243,Fictional Halifax Institute 243,CA,university,NS,Halifax,train
+CA-0244,Fictional Vancouver Institute 244,CA,private_career_college,BC,Vancouver,score
+CA-0245,Fictional Montréal Institute 245,CA,public_college,QC,Montréal,score
+CA-0246,Fictional Brandon Institute 246,CA,public_college,MB,Brandon,test
+CA-0247,Fictional Québec City Institute 247,CA,university,QC,Québec City,train
+CA-0248,Fictional Montréal Institute 248,CA,private_career_college,QC,Montréal,validation
+CA-0249,Fictional Québec City Institute 249,CA,public_college,QC,Québec City,train
+CA-0250,Fictional Victoria Institute 250,CA,university,BC,Victoria,train
+CA-0251,Fictional Brandon Institute 251,CA,public_college,MB,Brandon,test
+CA-0252,Fictional Winnipeg Institute 252,CA,university,MB,Winnipeg,train
+CA-0253,Fictional Sydney Institute 253,CA,university,NS,Sydney,train
+CA-0254,Fictional Victoria Institute 254,CA,private_career_college,BC,Victoria,test
+CA-0255,Fictional Vancouver Institute 255,CA,private_career_college,BC,Vancouver,validation
+CA-0256,Fictional Brandon Institute 256,CA,private_career_college,MB,Brandon,validation
+CA-0257,Fictional Ottawa Institute 257,CA,public_college,ON,Ottawa,train
+CA-0258,Fictional Victoria Institute 258,CA,university,BC,Victoria,train
+CA-0259,Fictional Victoria Institute 259,CA,private_career_college,BC,Victoria,train
+CA-0260,Fictional Edmonton Institute 260,CA,public_college,AB,Edmonton,validation
+CA-0261,Fictional Sydney Institute 261,CA,private_career_college,NS,Sydney,train
+CA-0262,Fictional Winnipeg Institute 262,CA,university,MB,Winnipeg,train
+CA-0263,Fictional Vancouver Institute 263,CA,university,BC,Vancouver,train
+CA-0264,Fictional Sydney Institute 264,CA,public_college,NS,Sydney,train
+CA-0265,Fictional Montréal Institute 265,CA,public_college,QC,Montréal,train
+CA-0266,Fictional Toronto Institute 266,CA,university,ON,Toronto,train
+CA-0267,Fictional Winnipeg Institute 267,CA,university,MB,Winnipeg,train
+CA-0268,Fictional Calgary Institute 268,CA,public_college,AB,Calgary,test
+CA-0269,Fictional Halifax Institute 269,CA,private_career_college,NS,Halifax,train
+CA-0270,Fictional Brandon Institute 270,CA,public_college,MB,Brandon,validation
+CA-0271,Fictional Edmonton Institute 271,CA,public_college,AB,Edmonton,validation
+CA-0272,Fictional Sydney Institute 272,CA,public_college,NS,Sydney,validation
+CA-0273,Fictional Calgary Institute 273,CA,public_college,AB,Calgary,test
+CA-0274,Fictional Winnipeg Institute 274,CA,university,MB,Winnipeg,score
+CA-0275,Fictional Winnipeg Institute 275,CA,public_college,MB,Winnipeg,train
+CA-0276,Fictional Toronto Institute 276,CA,private_career_college,ON,Toronto,train
+CA-0277,Fictional Ottawa Institute 277,CA,private_career_college,ON,Ottawa,train
+CA-0278,Fictional Montréal Institute 278,CA,university,QC,Montréal,train
+CA-0279,Fictional Edmonton Institute 279,CA,private_career_college,AB,Edmonton,validation
+CA-0280,Fictional Toronto Institute 280,CA,private_career_college,ON,Toronto,score
+CA-0281,Fictional Edmonton Institute 281,CA,private_career_college,AB,Edmonton,train
+CA-0282,Fictional Sydney Institute 282,CA,private_career_college,NS,Sydney,train
+CA-0283,Fictional Toronto Institute 283,CA,university,ON,Toronto,train
+CA-0284,Fictional Vancouver Institute 284,CA,private_career_college,BC,Vancouver,score
+CA-0285,Fictional Brandon Institute 285,CA,public_college,MB,Brandon,test
+CA-0286,Fictional Edmonton Institute 286,CA,public_college,AB,Edmonton,train
+CA-0287,Fictional Edmonton Institute 287,CA,private_career_college,AB,Edmonton,score
+CA-0288,Fictional Victoria Institute 288,CA,university,BC,Victoria,train
+CA-0289,Fictional Montréal Institute 289,CA,public_college,QC,Montréal,test
+CA-0290,Fictional Sydney Institute 290,CA,private_career_college,NS,Sydney,train
+CA-0291,Fictional Ottawa Institute 291,CA,public_college,ON,Ottawa,train
+CA-0292,Fictional Sydney Institute 292,CA,university,NS,Sydney,train
+CA-0293,Fictional Sydney Institute 293,CA,public_college,NS,Sydney,validation
+CA-0294,Fictional Montréal Institute 294,CA,university,QC,Montréal,score
+CA-0295,Fictional Vancouver Institute 295,CA,university,BC,Vancouver,test
+CA-0296,Fictional Ottawa Institute 296,CA,public_college,ON,Ottawa,train
+CA-0297,Fictional Québec City Institute 297,CA,university,QC,Québec City,validation
+CA-0298,Fictional Brandon Institute 298,CA,university,MB,Brandon,validation
+CA-0299,Fictional Winnipeg Institute 299,CA,private_career_college,MB,Winnipeg,score
+CA-0300,Fictional Montréal Institute 300,CA,private_career_college,QC,Montréal,train

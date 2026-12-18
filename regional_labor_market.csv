@@ -1,0 +1,97 @@
+country,region,discipline,example_occupation,report_year,projected_growth_pct,annual_openings,source_type
+US,CA,Business,Business operations specialist,2024,13.1,105,simulated_outlook
+US,CA,Computing,Software developer,2024,11.7,151,simulated_outlook
+US,CA,Health,Medical records specialist,2024,4.0,558,simulated_outlook
+US,CA,Engineering,Engineering technician,2024,0.7,1343,simulated_outlook
+US,CA,Arts,Graphic designer,2024,6.0,1091,simulated_outlook
+US,CA,Trades,Electrician,2024,2.4,142,simulated_outlook
+US,CA,Education,Teaching assistant,2024,-1.6,520,simulated_outlook
+US,CA,Science,Laboratory technician,2024,14.6,1235,simulated_outlook
+US,TX,Business,Business operations specialist,2024,6.8,996,simulated_outlook
+US,TX,Computing,Software developer,2024,1.4,1582,simulated_outlook
+US,TX,Health,Medical records specialist,2024,2.5,817,simulated_outlook
+US,TX,Engineering,Engineering technician,2024,0.1,374,simulated_outlook
+US,TX,Arts,Graphic designer,2024,5.1,1110,simulated_outlook
+US,TX,Trades,Electrician,2024,10.8,1610,simulated_outlook
+US,TX,Education,Teaching assistant,2024,-2.1,40,simulated_outlook
+US,TX,Science,Laboratory technician,2024,14.4,1071,simulated_outlook
+US,NY,Business,Business operations specialist,2024,-2.1,642,simulated_outlook
+US,NY,Computing,Software developer,2024,12.4,538,simulated_outlook
+US,NY,Health,Medical records specialist,2024,8.8,585,simulated_outlook
+US,NY,Engineering,Engineering technician,2024,1.6,1099,simulated_outlook
+US,NY,Arts,Graphic designer,2024,0.3,561,simulated_outlook
+US,NY,Trades,Electrician,2024,-0.2,1249,simulated_outlook
+US,NY,Education,Teaching assistant,2024,-0.3,1354,simulated_outlook
+US,NY,Science,Laboratory technician,2024,15.9,688,simulated_outlook
+US,IL,Business,Business operations specialist,2024,-1.5,609,simulated_outlook
+US,IL,Computing,Software developer,2024,13.2,950,simulated_outlook
+US,IL,Health,Medical records specialist,2024,11.5,1411,simulated_outlook
+US,IL,Engineering,Engineering technician,2024,9.6,456,simulated_outlook
+US,IL,Arts,Graphic designer,2024,11.8,1588,simulated_outlook
+US,IL,Trades,Electrician,2024,10.4,1103,simulated_outlook
+US,IL,Education,Teaching assistant,2024,1.3,1253,simulated_outlook
+US,IL,Science,Laboratory technician,2024,3.1,384,simulated_outlook
+US,WA,Business,Business operations specialist,2024,13.9,628,simulated_outlook
+US,WA,Computing,Software developer,2024,-1.4,663,simulated_outlook
+US,WA,Health,Medical records specialist,2024,10.1,956,simulated_outlook
+US,WA,Engineering,Engineering technician,2024,8.0,1629,simulated_outlook
+US,WA,Arts,Graphic designer,2024,15.5,575,simulated_outlook
+US,WA,Trades,Electrician,2024,9.3,1736,simulated_outlook
+US,WA,Education,Teaching assistant,2024,-1.0,1254,simulated_outlook
+US,WA,Science,Laboratory technician,2024,12.2,1770,simulated_outlook
+US,MA,Business,Business operations specialist,2024,2.6,197,simulated_outlook
+US,MA,Computing,Software developer,2024,11.3,179,simulated_outlook
+US,MA,Health,Medical records specialist,2024,10.3,1220,simulated_outlook
+US,MA,Engineering,Engineering technician,2024,12.8,916,simulated_outlook
+US,MA,Arts,Graphic designer,2024,1.0,538,simulated_outlook
+US,MA,Trades,Electrician,2024,4.6,1281,simulated_outlook
+US,MA,Education,Teaching assistant,2024,11.9,540,simulated_outlook
+US,MA,Science,Laboratory technician,2024,1.9,1095,simulated_outlook
+CA,ON,Business,Business operations specialist,2024,12.6,1794,simulated_outlook
+CA,ON,Computing,Software developer,2024,0.1,678,simulated_outlook
+CA,ON,Health,Medical records specialist,2024,5.8,1752,simulated_outlook
+CA,ON,Engineering,Engineering technician,2024,7.1,459,simulated_outlook
+CA,ON,Arts,Graphic designer,2024,3.2,1544,simulated_outlook
+CA,ON,Trades,Electrician,2024,3.9,1240,simulated_outlook
+CA,ON,Education,Teaching assistant,2024,4.9,1465,simulated_outlook
+CA,ON,Science,Laboratory technician,2024,5.3,994,simulated_outlook
+CA,BC,Business,Business operations specialist,2024,-0.0,416,simulated_outlook
+CA,BC,Computing,Software developer,2024,13.1,1038,simulated_outlook
+CA,BC,Health,Medical records specialist,2024,3.7,560,simulated_outlook
+CA,BC,Engineering,Engineering technician,2024,6.4,906,simulated_outlook
+CA,BC,Arts,Graphic designer,2024,5.6,97,simulated_outlook
+CA,BC,Trades,Electrician,2024,7.2,1163,simulated_outlook
+CA,BC,Education,Teaching assistant,2024,9.2,311,simulated_outlook
+CA,BC,Science,Laboratory technician,2024,11.9,1400,simulated_outlook
+CA,AB,Business,Business operations specialist,2024,9.4,856,simulated_outlook
+CA,AB,Computing,Software developer,2024,-0.3,513,simulated_outlook
+CA,AB,Health,Medical records specialist,2024,-1.6,1022,simulated_outlook
+CA,AB,Engineering,Engineering technician,2024,12.8,312,simulated_outlook
+CA,AB,Arts,Graphic designer,2024,13.9,456,simulated_outlook
+CA,AB,Trades,Electrician,2024,11.1,1374,simulated_outlook
+CA,AB,Education,Teaching assistant,2024,-0.5,1350,simulated_outlook
+CA,AB,Science,Laboratory technician,2024,15.3,1466,simulated_outlook
+CA,QC,Business,Business operations specialist,2024,6.0,1373,simulated_outlook
+CA,QC,Computing,Software developer,2024,5.5,176,simulated_outlook
+CA,QC,Health,Medical records specialist,2024,-0.9,1658,simulated_outlook
+CA,QC,Engineering,Engineering technician,2024,-1.3,1675,simulated_outlook
+CA,QC,Arts,Graphic designer,2024,11.1,1380,simulated_outlook
+CA,QC,Trades,Electrician,2024,6.1,339,simulated_outlook
+CA,QC,Education,Teaching assistant,2024,15.0,950,simulated_outlook
+CA,QC,Science,Laboratory technician,2024,8.0,464,simulated_outlook
+CA,NS,Business,Business operations specialist,2024,14.4,797,simulated_outlook
+CA,NS,Computing,Software developer,2024,11.6,165,simulated_outlook
+CA,NS,Health,Medical records specialist,2024,7.3,1331,simulated_outlook
+CA,NS,Engineering,Engineering technician,2024,6.5,1726,simulated_outlook
+CA,NS,Arts,Graphic designer,2024,14.6,1107,simulated_outlook
+CA,NS,Trades,Electrician,2024,8.2,129,simulated_outlook
+CA,NS,Education,Teaching assistant,2024,4.9,511,simulated_outlook
+CA,NS,Science,Laboratory technician,2024,-0.8,1167,simulated_outlook
+CA,MB,Business,Business operations specialist,2024,14.4,932,simulated_outlook
+CA,MB,Computing,Software developer,2024,9.7,1085,simulated_outlook
+CA,MB,Health,Medical records specialist,2024,4.0,311,simulated_outlook
+CA,MB,Engineering,Engineering technician,2024,8.6,1280,simulated_outlook
+CA,MB,Arts,Graphic designer,2024,15.2,1331,simulated_outlook
+CA,MB,Trades,Electrician,2024,-1.7,858,simulated_outlook
+CA,MB,Education,Teaching assistant,2024,6.3,1083,simulated_outlook
+CA,MB,Science,Laboratory technician,2024,4.2,265,simulated_outlook
